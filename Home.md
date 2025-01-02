@@ -36,7 +36,7 @@ Below are the course modules and resource links used in the course. We will not 
   * Prompt engineering
   * GitHub Copilot prompt engineering
 * Safety and security
-* Questions and Answers
+* Questions and answers
 * Conclusion
 
 GitHub is a trademark of GitHub, Inc. This course is not affiliated with or endorsed by GitHub or Microsoft.
