@@ -1,5 +1,5 @@
 ## Table of contents
 
-* [Overview](home.md)
+* [Overview]([[Home]])
 * Page 2
 * Page 3
