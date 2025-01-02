@@ -1,5 +1,6 @@
 # GitHub Copilot for Developers
 
+![image](https://github.com/user-attachments/assets/78b85e4c-56c8-4b2e-b46c-d3f67048522c)
 ## Course Description
 Welcome to the GitHub Copilot for Developers training. The following content is the courseware for this course. The course delivery is live, instructor-lead coding with Q&A. Students are encouraged to code with the instructor if they have Copilot ready in Visual Studio Code and optionally in other editors.
 
@@ -20,21 +21,22 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## Course Outline
 * Welcome
-* Copilot overview
+* GitHub Copilot overview
 * IDE and Visual Studio Code
-* Configure Copilot in the IDE
-* Copilot and context
-* Copilot suggestions
-* Human language to programming language and back
-* Programming language to programming language
-* Fix code
-* Generate unit tests
-* Document code
-* Copilot Chat
-* Copilot Chat and prompt engineering
-* Prompt engineering
-* Copilot chat and prompt engineering in practice
+  * Configure Copilot in the IDE
+  * GitHub Copilot and context
+  * GitHub Copilot suggestions
+  * Human language to programming language and back
+  * Programming language to programming language
+  * Fix code
+  * Generate unit tests
+  * Document code
+* GitHub Copilot Chat
+  * Chat with GitHub Copilot
+  * Prompt engineering
+  * GitHub Copilot prompt engineering
 * Safety and security
 * Questions and Answers
+* Conclusion
 
 GitHub is a trademark of GitHub, Inc. This course is not affiliated with or endorsed by GitHub or Microsoft.
