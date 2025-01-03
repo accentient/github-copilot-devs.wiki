@@ -22,7 +22,7 @@ Below are the course modules and resource links used in the course. We will not 
 ## Course Outline
 - Welcome
 - [GitHub Copilot overview](Overview)
-- IDE and Visual Studio Code
+- [Visual Studio Code](Visual Studio Code)
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
@@ -31,11 +31,11 @@ Below are the course modules and resource links used in the course. We will not 
   - Fix code
   - Generate unit tests
   - Document code
-- GitHub Copilot Chat
+- [GitHub Copilot Chat](GitHub Copilot Chat)
   - Chat with GitHub Copilot
   - Prompt engineering
   - GitHub Copilot prompt engineering
-- Safety and security
+- [Safety and security](Safety and security)
 - Questions and answers
 - Conclusion
 
