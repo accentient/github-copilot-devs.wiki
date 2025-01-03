@@ -21,7 +21,7 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## Course Outline
 - Welcome
-- GitHub Copilot overview
+- [GitHub Copilot overview](Overview)
 - IDE and Visual Studio Code
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
