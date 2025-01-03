@@ -4,7 +4,7 @@
 - [Overview](Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
-  - [AI Pair Programmer](GitHub-Copilot-is-an-AI-Pair-Programmer)
+  - [An AI Pair Programmer](GitHub-Copilot-is-an-AI-Pair-Programmer)
 - [Visual Studio Code](Visual-Studio-Code)
   - [Suggesting code](Home)
   - [Discussing code](Home)
