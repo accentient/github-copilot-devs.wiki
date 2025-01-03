@@ -10,5 +10,5 @@
   - [Discussing code](Home)
   - [Fixing code](Home)
 - [GitHub Copilot Chat](Home)
-- [Safety and security](Home)
+- [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
