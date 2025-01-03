@@ -1,4 +1,11 @@
-# Safety and Security
+# Privacy and Safety
+
+## Privacy
+If you have an Individual GitHub Copilot license, you can choose whether or not to allow your prompts and suggestions to be used for improving the Copilot model. This is an optional setting that you can enable or disable at any time. If you decide to opt in, your prompts and suggestions will be anonymized and combined with data from other users to enhance the Copilot model. If you prefer to opt out, your prompts and suggestions will not be included in training or improvement processes.
+
+For users with a Business or Enterprise GitHub Copilot license, prompts and suggestions are not utilized for training or improving the Copilot model. This measure is in place to ensure the privacy and security of your organization’s data and code. Additionally, these prompts and suggestions are not shared with GitHub or any third parties, and there is no option to opt in.
+
+GitHub collects user interaction data to enhance the performance of the Copilot model and provide user support. This data consists of prompts, suggestions, and other interactions with the Copilot system. It is securely stored and managed in accordance with GitHub’s privacy policy. Interaction data is retained for up to 24 months but does not include specific prompts or suggestions.
 
 ## Public Code Matches
 One common concern surrounding GitHub Copilot is its ability to generate code that closely resembles existing code from public repositories. This has sparked ongoing discussions about the legal and ethical implications of using AI-generated code that may mirror publicly available content. This section will dive into the concept of public code matches and highlight key considerations developers should keep in mind.
