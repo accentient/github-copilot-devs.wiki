@@ -2,7 +2,7 @@
 
 - [Introduction](Home)
 - [Overview](Overview)
-- [Visual Studio Code](Visual Studio Code)
+- [Visual Studio Code](Visual%20Studio%20Code)
   - [Suggesting code](Home)
   - [Discussing code](Home)
   - [Fixing code](Home)
