@@ -2,6 +2,7 @@
 
 - [Introduction](Home)
 - [Overview](Overview)
+  - [Subscriptions](Subscriptions)
   - [AI Pair Programmer](GitHub-Copilot-is-an-AI-Pair-Programmer)
 - [Visual Studio Code](Visual%20Studio%20Code)
   - [Suggesting code](Home)
