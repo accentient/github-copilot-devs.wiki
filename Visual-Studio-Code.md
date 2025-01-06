@@ -10,3 +10,5 @@ The GitHub Copilot Chat extension for Visual Studio Code takes the integration a
 
 ## Keeping the Two Extensions in Sync
 It's important to keep the GitHub Copilot and GitHub Copilot Chat extensions updated together to ensure they work smoothly and efficiently. Updates often bring performance improvements, bug fixes, and new features that enhance how the extensions function. By keeping both extensions up to date, you can make sure that the AI suggestions and the chat interface work well together. This helps avoid compatibility issues and ensures that any improvements or fixes are applied consistently, providing a better overall experience.
+
+Here are [instructions](https://code.visualstudio.com/docs/copilot/setup-simplified) for using GitHub Copilot in VS Code.
