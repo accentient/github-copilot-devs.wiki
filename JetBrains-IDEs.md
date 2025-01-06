@@ -23,20 +23,21 @@ GitHub Copilot is also constantly getting better, with regular updates that add 
 ## Compatible JetBrains IDEs
 To use GitHub Copilot in JetBrains, you must have a compatible JetBrains IDE installed. GitHub Copilot is compatible with the following IDEs:
 - IntelliJ IDEA (Ultimate, Community, Educational)
-- Android Studio
-- AppCode
-- CLion
-- Code With Me Guest
-- DataGrip
-- DataSpell
-- GoLand
-- JetBrains Client
-- MPS
-- PhpStorm
-- Rider
-- RubyMine
-- RustRover
+- PyCharm (Professional, Community, Educational)
 - WebStorm
+- Android Studio
+- PhpStorm
+- CLion
+- Rider
+- GoLand
+- DataGrip
+- RubyMine
+- DataSpell
+- AppCode
+- MPS
+- RustRover
+- JetBrains Client
+- Code With Me Guest
 - Writerside
 
 ## GitHub Copilot Plugin
