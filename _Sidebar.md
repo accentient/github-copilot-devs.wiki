@@ -9,7 +9,7 @@
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
   - [JetBrains IDEs](JetBrains-IDEs)
-  - [Vim/NeoVim](Vim/NeoVim)
+  - [Vim/NeoVim](Vim-and-NeoVim)
 - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
   - [Suggesting code](Home)
   - [Discussing code](Home)
