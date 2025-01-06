@@ -14,6 +14,9 @@
   - [Prompt Engineering](Prompt-Engineering)
   - GitHub Copilot prompt engineering
 - [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
+- Hands On
+  - Java
+    - (Code Completion)[Java-Code-Completion]
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
