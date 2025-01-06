@@ -1,4 +1,3 @@
-# GitHub Copilot Overview
 ## Understanding GitHub Copilot
 GitHub Copilot serves as an AI-powered coding assistant designed to streamline the development process by offering intelligent code suggestions. It leverages OpenAI's Codex, a sophisticated machine-learning model trained on a diverse range of publicly available and licensed private repositories hosted on GitHub. Integrated seamlessly with tools like Visual Studio Code and other compatible editors via plugins, Copilot enhances productivity by assisting with code generation, comprehension, and exploration.
 
