@@ -28,8 +28,8 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## Materials
 
-- [Course Outline](Outline.pdf)
-- [Course Slides](Slides.pdf)
+- [Syllabus](https://github.com/accentient/github-copilot-devs/blob/main/Outline.pdf)
+- [Slides](https://github.com/accentient/github-copilot-devs/blob/main/Slides.pdf)
 
 ## How to Participate
 
