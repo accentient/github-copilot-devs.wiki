@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/15eb5c47-237f-4ef4-9ae5-3c84bc2ad229)
+
 GitHub Copilot integrates seamlessly with Visual Studio Code, providing developers with AI-powered code suggestions directly within their favorite code editor. Once the GitHub Copilot extension is installed, it starts offering code completions and suggestions as you type, helping you write code faster and with fewer errors. The integration leverages the context of your current file and project to provide relevant suggestions, making it a powerful tool for both experienced developers and those new to coding.
 
 ## GitHub Copilot Extension
