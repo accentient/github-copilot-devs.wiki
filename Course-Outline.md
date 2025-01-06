@@ -1,0 +1,26 @@
+- Welcome
+- [GitHub Copilot Overview](GitHub-Copilot-Overview)
+  - [Subscriptions](Subscriptions)
+  - [Setup and Integration](Setup-and-Integration)
+  - [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
+- IDEs and Clients
+  - [Visual Studio Code](Visual-Studio-Code)
+  - [Visual Studio](Visual-Studio)
+  - [Visual Studio Code](Visual Studio Code)
+  - [Visual Studio Code](Visual Studio Code)
+- Other
+  - Configure GitHub Copilot in the IDE
+  - GitHub Copilot and context
+  - GitHub Copilot suggestions
+  - Human language to programming language and back
+  - Programming language to programming language
+  - Fix code
+  - Generate unit tests
+  - Document code
+- [GitHub Copilot Chat](GitHub Copilot Chat)
+  - Chat with GitHub Copilot
+  - Prompt engineering
+  - GitHub Copilot prompt engineering
+- [Safety and security](Safety and security)
+- Questions and answers
+- Conclusion
