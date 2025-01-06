@@ -7,7 +7,7 @@
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
   - [JetBrains IDEs](JetBrains-IDEs)
-  - [VIM/NeoVIM](Vim-NeoVIM)
+  - [VIM/NeoVIM](Vim-and-NeoVIM)
   - [Azure Data Studio](Azure-Data-Studio)
 - Other
   - Configure GitHub Copilot in the IDE
