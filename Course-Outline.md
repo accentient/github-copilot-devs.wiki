@@ -2,7 +2,6 @@
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
-  - [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - IDEs and Clients
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
@@ -10,7 +9,7 @@
   - [VIM/NeoVIM](Vim-and-NeoVIM)
   - [Azure Data Studio](Azure-Data-Studio)
   - [Xcode](Xcode)
-- Other
+- [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
