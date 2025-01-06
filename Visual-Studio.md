@@ -7,3 +7,5 @@ One of the best things about using GitHub Copilot with Visual Studio is how well
 GitHub Copilot is also constantly improving, with regular updates that add new features, enhance performance, and fix bugs. Keeping the extension up to date ensures you're always getting the best AI-assisted coding experience. All in all, GitHub Copilot is a fantastic tool for anyone looking to make their coding life easier and more efficient in Visual Studio.
 
 With Visual Studio 2022 version 17.10, GitHub Copilot and GitHub Copilot Chat are available to install as a single experience that combines both Copilot and Copilot Chat into one package. The unified GitHub Copilot experience is included as a built-in, recommended component by default in all workloads and is available through the Visual Studio Installer. For previous versions, GitHub Copilot and GitHub Copilot Chat are available as two separate extensions.
+
+Here are [instructions](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-install-and-states) for using GitHub Copilot in Visual Studio.
