@@ -6,8 +6,9 @@
 - IDEs and Clients
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
-  - [Visual Studio Code](Visual Studio Code)
-  - [Visual Studio Code](Visual Studio Code)
+  - [JetBrains IDEs](JetBrains-IDEs)
+  - [VIM/NeoVIM](Vim-NeoVIM)
+  - [Azure Data Studio](Azure-Data-Studio)
 - Other
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
