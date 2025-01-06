@@ -1,4 +1,3 @@
-# Subscriptions
 GitHub Copilot is offered as a both free and paid subscription service, with plans tailored to meet the needs of individual developers, small to medium-sized teams, and large enterprises. Each plan comes with unique features designed to improve productivity, collaboration, and security.
 
 ## Copilot Free
