@@ -6,6 +6,7 @@
   - [Setup and Integration](Setup-and-Integration)
   - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - [Visual Studio Code](Visual-Studio-Code)
+- [Visual Studio](Visual-Studio)
   - [Suggesting code](Home)
   - [Discussing code](Home)
   - [Fixing code](Home)
