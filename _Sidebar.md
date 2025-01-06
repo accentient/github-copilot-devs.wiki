@@ -1,7 +1,7 @@
 ## Table of contents
 
 - [GitHub Copilot for Developers](Home)
-- [Overview](GitHub-Copilot-Overview)
+- [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
   - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
