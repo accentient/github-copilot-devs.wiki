@@ -21,10 +21,10 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## Course Outline
 - Welcome
-- [GitHub Copilot](GitHub-Copilot-Overview)
+- [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
-  - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
+  - [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - IDEs and Clients
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
