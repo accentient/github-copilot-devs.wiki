@@ -20,7 +20,7 @@
   - Document code
 - [GitHub Copilot Chat](GitHub Copilot Chat)
   - Chat with GitHub Copilot
-  - Prompt engineering
+  - [Prompt Engineering](Prompt-Engineering)
   - GitHub Copilot prompt engineering
 - [Safety and security](Safety and security)
 - Questions and answers
