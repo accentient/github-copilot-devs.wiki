@@ -11,7 +11,7 @@
   - [Vim/NeoVim](Vim-and-NeoVim)
   - [Azure Data Studio](Azure-Data-Studio)
   - [Xcode](Xcode)
-- [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
+- [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
   - [Suggesting code](Home)
   - [Discussing code](Home)
   - [Fixing code](Home)
