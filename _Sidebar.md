@@ -16,5 +16,6 @@
   - [Discussing code](Home)
   - [Fixing code](Home)
 - [GitHub Copilot Chat](Home)
+  - [Prompt Engineering](Prompt-Engineering)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
