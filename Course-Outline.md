@@ -9,6 +9,7 @@
   - [JetBrains IDEs](JetBrains-IDEs)
   - [VIM/NeoVIM](Vim-and-NeoVIM)
   - [Azure Data Studio](Azure-Data-Studio)
+  - [Xcode](Xcode)
 - Other
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
