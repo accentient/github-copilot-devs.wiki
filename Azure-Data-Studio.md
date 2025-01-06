@@ -10,4 +10,4 @@ The integration of GitHub Copilot with Azure Data Studio brings the power of AI-
 
 To use GitHub Copilot in Azure Data Studio, you need to install the GitHub Copilot extension from the Azure Data Studio marketplace. Once installed, you will need to sign in with your GitHub account to activate the extension. The setup process is straightforward and ensures that you can start using Copilot's features with minimal effort. After enabling the extension, you will start seeing code suggestions as you type. You can accept these suggestions with a simple keybinding or dismiss them if they are not relevant.
 
-
+Here are [instructions](https://techcommunity.microsoft.com/blog/educatordeveloperblog/getting-started-with-github-copilot-in-azure-data-studio/3990586) for using GitHub Copilot in Azure Data Studio.
