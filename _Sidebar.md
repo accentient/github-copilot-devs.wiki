@@ -1,7 +1,7 @@
 ## Table of contents
 
 - [GitHub Copilot for Developers](Home)
-  - [Outline](Outline)
+  - [Course Outline](Course-Outline)
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
