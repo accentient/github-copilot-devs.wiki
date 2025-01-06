@@ -5,7 +5,6 @@
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
-- IDEs and Clients
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
   - [JetBrains IDEs](JetBrains-IDEs)
