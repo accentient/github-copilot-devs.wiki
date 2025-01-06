@@ -42,3 +42,5 @@ To use GitHub Copilot in JetBrains, you must have a compatible JetBrains IDE ins
 
 ## GitHub Copilot Plugin
 Using the plugin is super easy. You can accept, reject, or modify the suggestions with just a click, and there are convenient keyboard shortcuts to navigate through them or trigger Copilot when you need it. This makes GitHub Copilot feel like a natural part of your coding workflow, boosting your productivity without getting in the way. Plus, it supports a wide range of programming languages and frameworks, so it's useful no matter what kind of project you're working on.
+
+Here are [instructions](https://docs.github.com/en/copilot/managing-copilot/configure-personal-settings/configuring-github-copilot-in-your-environment?tool=jetbrains) for using GitHub Copilot in the JetBrains IDE.
