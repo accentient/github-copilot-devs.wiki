@@ -25,7 +25,13 @@ Below are the course modules and resource links used in the course. We will not 
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
   - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
-- [Visual Studio Code](Visual Studio Code)
+- IDEs and Clients
+  - [Visual Studio Code](Visual-Studio-Code)
+  - [Visual Studio](Visual-Studio)
+  - [Visual Studio Code](Visual Studio Code)
+  - [Visual Studio Code](Visual Studio Code)
+- Other
+
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
