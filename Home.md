@@ -21,7 +21,7 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## Course Outline
 - Welcome
-- GitHub Copilot [GitHub-Copilot-Overview](Overview)
+- [GitHub Copilot](GitHub-Copilot-Overview)
   - [Subscriptions](Subscriptions)
   - [Setup and Integration](Setup-and-Integration)
   - [An AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
