@@ -32,20 +32,20 @@ Scaffold a new Java console app named JavaDemo
 **Step 3: Implement Length Conversion**  
 - Within the UnitConverter class, add a comment to prompt GitHub Copilot
 ```
-// Implement length conversion
+// Implement length conversion methods
 ```
 - Press `Tab` and `Enter` to accept the generated code, method by method; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
 
 **Step 4: Implement Temperature Conversion**  
 - Within the UnitConverter class, add a comment to prompt GitHub Copilot
 ```
-// Implement temperature conversion
+// Implement temperature conversion methods
 ```
 
 **Step 5: Implement Weight Conversion**  
 - Within the UnitConverter class, add a comment to prompt GitHub Copilot
 ```
-// Implement weight conversion
+// Implement weight conversion methods
 ```
 - Review the code and ensure that it builds
 
@@ -57,9 +57,5 @@ Scaffold a new Java console app named JavaDemo
 - Review the code and ensure that it builds
 - Run the app
 
-**Step 6: Implement a Client UI**  
-- Add a comment to guide GitHub Copilot:
-
-```
-// Create a main method to allow users to select conversion type and input values.
-```
+## Summary
+In this hands-on activity, participants built a unit converter application in Java using GitHub Copilot as an AI coding assistant. Through guided prompts, they learned to integrate Copilot into their development workflow, generated code for length, temperature, and weight conversions, wrote JUnit tests, and refined AI-generated suggestions, gaining practical experience in accelerating software development with AI tools.
