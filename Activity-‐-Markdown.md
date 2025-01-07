@@ -11,39 +11,36 @@ This activity introduces students how to use GitHub Copilot to create and format
 
 ## Steps  
 **Step 1: Project setup**  
-- Ask GitHub Copilot chat to scaffold a new Markdown project.
+- Ask GitHub Copilot Chat to scaffold a new Markdown project
 ```
 @workspace /new empty workspace named Markdown with a README.md
 ```
 **Step 2: Begin Creating the README**  
-- Clear all existing content from the README.md
-- Open GitHub Copilot Chat and start a new chat.
-- Ask for markdown assistance to use as a cheat sheet.
+- Open the default README.md and clear any existing content
+- Open GitHub Copilot Chat and start a new chat
+- Ask for markdown assistance to use as a cheat sheet
 ```
-Show some common techniques of styling in markdown.
+Show some common techniques of styling in markdown
 ```
-**Step 3: Let GitHub Copilot Get Your Started**  
-- Begin creating a sample 
-
-5.	Start typing in these kinds of things …
-
+**Step 3: Let GitHub Copilot Create Your Agenda**  
+- Add a comment at the top of the file
+```
 <!--
-This document provides an agenda and outline of an "Introduction to GitHub Copilot" workshop.
-
-The training session is designed to be delivered in a 4-hour session.
+This document provides an agenda for a 3-hour "Introduction to GitHub Copilot" workshop.
 -->
+```
+- Press `Tab` and `Enter` to accept the generated text; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
+- Press `Esc` once the agenda has been created
 
-# Introduction to GitHub Copilot Workshop
-
-## Agenda
-
-- Introduction to GitHub Copilot
-
-## Outline
-
-### Introduction to GitHub Copilot
-
-… etc.
+**Step 4: Let GitHub Copilot Create Your Outline**  
+- Add a comment at the bottom of the file
+```
+<!--
+This document provides an agenda for a 3-hour "Introduction to GitHub Copilot" workshop.
+-->
+```
+- Press `Tab` and `Enter` to accept the generated text; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
+- Press `Esc` once the agenda has been created
 
 <!--
 Create a table of instructors with the following columns:
