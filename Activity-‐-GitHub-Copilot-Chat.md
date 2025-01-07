@@ -8,7 +8,7 @@ The objective of this activity is to help users understand GitHub Copilot Chat's
 - GitHub Copilot extension(s) installed
 - Active GitHub Copilot subscription
 
-### Steps  
+## Steps
 **Step 1: Get to know GitHub Copilot**  
 - Ask GitHub Copilot Chat some questions like these:
 
@@ -51,5 +51,7 @@ How do you generate your responses?
 ```
 @vscode how do I change theme colors? (show in command palette)
 ```
-
 Try some variations, and ask some follow-up questions.
+
+## Summary
+In this activity, you interacted with GitHub Copilot Chat by asking a series of questions to explore its capabilities. This exercise provided a better understanding of Copilot's functionality, preparing participants to use it effectively in their development workflows.
