@@ -16,6 +16,7 @@
   - [Prompt Engineering](Prompt-Engineering)
 - [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - Activities
+  - [Markdown](Activity---Markdown)
   - [Java](Activity-‐-Java-Code-Generation)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
