@@ -1,5 +1,3 @@
-Create a Unit Converter in Java with GitHub Copilot
-
 Ask GitHub Copilot Chat some questions like these:
 
 ```
