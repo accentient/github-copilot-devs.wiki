@@ -1,7 +1,7 @@
 # Create a Document in Markdown with GitHub Copilot
 
 ### Objective  
-This activity introduces students how to use GitHub Copilot to create and format a GitHub Copilot training agenda and outline using markdown. Copilot will do all of the work and make the process smooth by offering smart suggestions and real-time guidance.
+The objective of this activity is to give students the skills to use GitHub Copilot for creating and formatting a markdown document by leveraging Copilot's smart suggestions and real-time guidance.
 
 ### Prerequisites  
 - Visual Studio Code with GitHub Copilot enabled
