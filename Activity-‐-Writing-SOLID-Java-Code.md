@@ -1,4 +1,4 @@
-# Make Your Code SOLID
+# Writing SOLID Java Code
 
 ### Objective  
 This activity introduces Java developers to GitHub Copilot while building a simple Unit Converter application. The activity demonstrates how Copilot assists in generating code, providing suggestions, and reducing development time. By the end of the activity, students will:
