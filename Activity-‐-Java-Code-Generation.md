@@ -47,6 +47,15 @@ Scaffold a new Java console app named JavaDemo
 ```
 // Implement weight conversion
 ```
+- Review the code and ensure that it builds
+
+**Step 6: Implement a Client UI**  
+- Within the Main class, add a comment to prompt GitHub Copilot
+```
+// Call conversion methods
+```
+- Review the code and ensure that it builds
+- Run the app
 
 **Step 6: Implement a Client UI**  
 - Add a comment to guide GitHub Copilot:
