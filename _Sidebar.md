@@ -18,8 +18,8 @@
 - Activities
   - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
   - [Markdown](Activity-‐-Markdown)
-  - [Code Generation (Java)](Activity-‐-Java-Code-Generation)
-  - [Code Improvement (Java)](Activity-‐-Java-Code-Improvement)
+  - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
+  - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
