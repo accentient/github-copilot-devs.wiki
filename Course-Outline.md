@@ -11,9 +11,7 @@
   - [Azure Data Studio](Azure-Data-Studio)
   - [Xcode](Xcode)
 - [GitHub Copilot Chat](GitHub Copilot Chat)
-  - Chat with GitHub Copilot
   - [Prompt Engineering](Prompt-Engineering)
-  - GitHub Copilot prompt engineering
 - [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - Activities
   - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
