@@ -25,7 +25,7 @@ Scaffold a new Java console app named JavaDemo
 **Step 2: Create a UnitConverter class**  
 - Open Main.java and add a comment at the top to prompt GitHub Copilot
 ```
-// Create an empty UnitConverter class
+// Create an empty private UnitConverter class
 ```
 - Press `Tab` and `Enter` to accept the generated code
 
