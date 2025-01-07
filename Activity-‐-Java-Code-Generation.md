@@ -24,7 +24,7 @@ Use GitHub Copilot to scaffold and write a simple Unit Converter console app in 
 **Step 2: Implement a UnitConverter class**  
 - Write a class-level comment prompt for GitHub Copilot:
 
-```bash
+```
 // Create a UnitConverter class
 ```
 **GitHub Copilot Tip**: If necessary, start typing the class definition.
@@ -32,24 +32,24 @@ Use GitHub Copilot to scaffold and write a simple Unit Converter console app in 
 **Step 3: Implement Temperature Conversion**  
 - Add a comment to guide GitHub Copilot:
 
-```bash
+```
 // Add methods to convert temperature
 ```
 **Step 4: Implement Length Conversion**  
 - Add a comment to guide GitHub Copilot:
 
-```bash
+```
 // Add methods to convert length
 ```
 **Step 5: Implement Weight Conversion**  
 - Add a comment to guide GitHub Copilot:
 
-```bash
+```
 // Add methods to convert weight
 ```
 **Step 6: Implement a Client UI**  
 - Add a comment to guide GitHub Copilot:
 
-```bash
+```
 // Create a main method to allow users to select conversion type and input values.
 ```
