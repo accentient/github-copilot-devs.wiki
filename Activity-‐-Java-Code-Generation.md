@@ -22,31 +22,32 @@ Use GitHub Copilot to scaffold and write a simple Unit Converter console app in 
 Scaffold a new Java console app named JavaDemo
 ```
 
-**Step 2: Implement a UnitConverter class**  
+**Step 2: Create a UnitConverter class**  
 - Open Main.java and add a comment at the top to prompt GitHub Copilot
 ```
 // Create an empty UnitConverter class
 ```
-**GitHub Copilot Tip**: If necessary, start typing the class definition.
+- Press `Tab` and `Enter` to accept the generated code
 
-**Step 3: Implement Temperature Conversion**  
-- Add a comment to guide GitHub Copilot:
+**Step 3: Implement Length Conversion**  
+- Within the UnitConverter class, add a comment to prompt GitHub Copilot
+```
+// Implement length conversion
+```
+- Press `Tab` and `Enter` to accept the generated code, method by method; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
 
+**Step 4: Implement Temperature Conversion**  
+- Within the UnitConverter class, add a comment to prompt GitHub Copilot
 ```
-// Add methods to convert temperature
+// Implement temperature conversion
 ```
-**Step 4: Implement Length Conversion**  
-- Add a comment to guide GitHub Copilot:
 
-```
-// Add methods to convert length
-```
 **Step 5: Implement Weight Conversion**  
-- Add a comment to guide GitHub Copilot:
+- Within the UnitConverter class, add a comment to prompt GitHub Copilot
+```
+// Implement weight conversion
+```
 
-```
-// Add methods to convert weight
-```
 **Step 6: Implement a Client UI**  
 - Add a comment to guide GitHub Copilot:
 
