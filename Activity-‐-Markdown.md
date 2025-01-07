@@ -69,3 +69,6 @@ Add a few endorsements for this training course by well-known AI thought leaders
 
 **Step 8: (Optional) Save Your Document**  
 - Save your document
+
+## Summary
+In this activity, you learned how to use GitHub Copilot to efficiently create and format a Markdown document with AI-generated suggestions and real-time guidance. You explored Copilot's capabilities to scaffold projects, generate learning objectives, refine agendas, create outlines, and add creative content, making the document creation process smoother and more productive.
