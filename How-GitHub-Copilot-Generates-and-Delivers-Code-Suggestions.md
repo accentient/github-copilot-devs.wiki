@@ -1,0 +1,70 @@
+GitHub Copilot works seamlessly across different platforms — whether you're in a code editor, using the command line, using the mobile app, or chatting on GitHub.com. Behind the scenes, it follows a well-structured pipeline made up of user input, context enrichment tools, prompt construction, and the large language model (LLM) at its core.
+![image](https://github.com/user-attachments/assets/944c0744-39b1-4781-a392-abb77d692d89)
+---
+## 1. Gathering Context and Building a Prompt  
+
+Great answers require great context, and GitHub Copilot starts by gathering as much relevant information as possible from your current session.  
+
+- **From the Code Editor:** Copilot pulls context from the file you're working on, related files nearby, repository URLs, and file paths.  
+- **From Copilot Chat:** It considers highlighted code, previous questions, and responses in your conversation.  
+- **Custom Control:** You can fine-tune what Copilot uses by updating your **content exclusion settings**.  
+
+For example, if you're editing a file with **business logic**, having the **unit test file** open as well helps Copilot understand how the business logic should behave.  
+
+➡️ Learn more about how Copilot handles your data at the [GitHub Copilot Trust Center](https://trust.github.com).  
+
+---
+
+## **2. Validating the Prompt for Safety and Relevance**  
+
+Once Copilot builds a prompt, it’s sent securely to a **proxy server hosted on GitHub-owned Azure infrastructure**. Before reaching the LLM, the prompt goes through a series of checks:  
+
+- **Toxic Language:** Filtering out harmful or inappropriate content.  
+- **Relevance:** Ensuring the question aligns with coding and software development.  
+- **Security Checks:** Blocking attempts to manipulate Copilot into revealing restricted information.  
+
+If the prompt passes these checks, it’s sent to the LLM for processing.  
+
+**Note:** Prompts are routed based on regional server capacity, so traffic might not always stay within a specific region.  
+
+---
+
+## **3. The LLM Generates a Response**  
+
+At the heart of GitHub Copilot is an **LLM hosted on GitHub-owned Azure servers**. This AI model, developed by OpenAI, has been trained on a vast dataset of public text and source code, including public GitHub repositories.  
+
+### **How Copilot Handles Your Data:**  
+- **In the Code Editor:** Prompts aren’t stored after generating suggestions. Individual users can also **opt out of sharing prompts** for fine-tuning purposes.  
+- **Outside the Editor (CLI, Mobile, or GitHub.com Chat):** Conversations and session history persist for continuity across sessions but **aren’t used for training the LLM**.  
+
+---
+
+## **4. Post-Processing the Response**  
+
+Before Copilot sends a suggestion back to you, it goes through another round of validation on the proxy server:  
+
+- **Toxic Language and Relevance:** The response is checked again for safety and alignment with your request.  
+- **Code Quality:** Suggestions are scanned for common bugs and security risks, like SQL injection or cross-site scripting.  
+- **Sensitive Information:** Copilot removes unique identifiers, such as email addresses, IPs, and hard-coded credentials.  
+- **Public Code Matching (Optional):** If enabled by an admin, responses are compared against public code on GitHub to prevent matches.  
+
+### **How Public Code Matching Works:**  
+- Suggestions over **~150 characters** are stripped of whitespace and compared against public GitHub code.  
+- If a match is found and filtering is enabled, the suggestion is discarded, and Copilot generates a new one.  
+
+This filter is most effective when Copilot has minimal context — like when starting a brand-new file or project.  
+
+---
+
+## **5. Delivering Suggestions Back to You**  
+
+Once a suggestion clears all checks, it’s sent back to you:  
+
+- In **code editors**, you might see multiple suggestions and can accept, reject, or refine them.  
+- In some IDEs (e.g., VS Code, Visual Studio, JetBrains), you can even accept suggestions **word-by-word** for finer control.  
+
+And with that, the cycle starts over again — Copilot uses your interactions to build better prompts and refine future suggestions.  
+
+---
+
+As you can see, GitHub Copilot isn’t just a code assistant — it’s a productivity multiplier. Studies show it can **boost developer productivity by up to 55% on well-defined tasks**. But speed is just one benefit. Understanding how your team interacts with Copilot — through surveys, developer feedback, and observing downstream impacts — can give you a clearer picture of its overall value.  
