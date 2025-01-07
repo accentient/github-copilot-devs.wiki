@@ -18,9 +18,10 @@
 - Activities
   - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
   - [Markdown](Activity-‐-Markdown)
-  - [Java Code Generation](Activity-‐-Java-Code-Generation)
-  - [Java Code Improvement](Activity-‐-Improve-Java-Code)
-  - [Writing Solid Java Code](Activity-‐-Writing-SOLID-Java-Code)
+  - [Code Generation (Java)](Activity-‐-Java-Code-Generation)
+  - [Code Improvement (Java)](Activity-‐-Improve-Java-Code)
+  - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
+- Other
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
