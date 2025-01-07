@@ -14,7 +14,8 @@
   - [Prompt Engineering](Prompt-Engineering)
   - GitHub Copilot prompt engineering
 - [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
-- Hands On
+- Activities
+  - [Visual Studio Code](Chat-Visual-Studio-Code)
   - Java
     - (Code Completion)[Java-Code-Completion]
   - Configure GitHub Copilot in the IDE
