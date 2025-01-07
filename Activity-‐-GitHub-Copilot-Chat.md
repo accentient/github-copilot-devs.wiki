@@ -6,16 +6,11 @@ The objective of this activity is to help users understand GitHub Copilot Chat's
 ### Prerequisites  
 - Visual Studio Code with GitHub Copilot enabled
 - GitHub Copilot extension(s) installed
-- Ensure markdown is enabled in GitHub Copilot Settings
 - Active GitHub Copilot subscription
 
-## Steps  
-**Step 1: Project setup**  
-- Ask GitHub Copilot Chat to scaffold a new Markdown project
-```
-@workspace /new empty workspace named Markdown with a README.md
-```
-Ask GitHub Copilot Chat some questions like these:
+### Steps  
+**Step 1: Get to know GitHub Copilot**  
+- Ask GitHub Copilot Chat some questions like these:
 
 ```
 What is your name?
