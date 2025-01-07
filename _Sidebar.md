@@ -19,7 +19,7 @@
   - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
   - [Markdown](Activity-‐-Markdown)
   - [Code Generation (Java)](Activity-‐-Java-Code-Generation)
-  - [Code Improvement (Java)](Activity-‐-Improve-Java-Code)
+  - [Code Improvement (Java)](Activity-‐-Java-Code-Improvement)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
