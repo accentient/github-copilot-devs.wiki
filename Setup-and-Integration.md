@@ -23,3 +23,30 @@ Beyond the officially supported IDEs, GitHub Copilot's capabilities can be exten
 - Emacs
 - Geany
 - Zed
+
+## Instruction Files
+
+GitHub Copilot instruction files are used to guide the behavior of GitHub Copilot in specific projects. These files provide instructions on how Copilot should interpret and generate code based on the project's requirements. By using instruction files, developers can customize the suggestions and completions provided by Copilot to better align with their coding standards and practices.
+
+The primary purpose of Copilot instruction files is to enhance the relevance and accuracy of code suggestions. These files can include information such as preferred coding styles, naming conventions, and specific libraries or frameworks used in the project. By providing this context, Copilot can generate code that is more consistent with the project's existing codebase, reducing the need for manual adjustments and improving overall productivity.
+
+### Creating an Instruction File
+
+To create an instruction file for GitHub Copilot, you typically add a configuration file (e.g., `.copilot.json`) to the root of your project. This file contains various settings and preferences that Copilot will use when generating code. For example, you can specify the programming languages used in the project, preferred code formatting styles, and any custom rules or guidelines that should be followed.
+
+Here is an example of a simple Copilot instruction file in JSON format:
+
+```json
+{
+  "language": "python",
+  "style": {
+    "indentation": "spaces",
+    "indent_size": 4
+  },
+  "naming_conventions": {
+    "variables": "snake_case",
+    "functions": "snake_case",
+    "classes": "PascalCase"
+  },
+  "libraries": ["numpy", "pandas"]
+}
