@@ -12,8 +12,8 @@ Use GitHub Copilot to scaffold and write a simple Unit Converter console app in 
 
 ### Prerequisites  
 - Java Development Kit (JDK) installed  
-- IntelliJ IDEA or VS Code with GitHub Copilot enabled
-- GitHub Copilot subscription and extension installed
+- VS Code or IntelliJ IDEA with GitHub Copilot enabled
+- Active GitHub Copilot subscription
 
 ## Steps  
 **Step 1: Project setup**  
