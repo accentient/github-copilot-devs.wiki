@@ -17,15 +17,15 @@ Use GitHub Copilot to scaffold and write a simple Unit Converter console app in 
 
 ## Steps  
 **Step 1: Project setup**  
-- Create a new Java project named **UnitConverter**
-
-**Tip**: Ask GitHub Copilot Chat to create the scaffolding for you
+- Create a new Java project
+```
+Scaffold a new Java console app named JavaDemo
+```
 
 **Step 2: Implement a UnitConverter class**  
-- Write a class-level comment prompt for GitHub Copilot:
-
+- Open Main.java and add a comment at the top to prompt GitHub Copilot
 ```
-// Create a UnitConverter class
+// Create an empty UnitConverter class
 ```
 **GitHub Copilot Tip**: If necessary, start typing the class definition.
 
