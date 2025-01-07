@@ -20,6 +20,7 @@
   - [Markdown](Activity-‐-Markdown)
   - [Java Code Generation](Activity-‐-Java-Code-Generation)
   - [Java Code Improvement](Activity-‐-Improve-Java-Code)
+  - [Writing Solid Java Code](Activity-‐-Writing-SOLID-Java-Code)
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
