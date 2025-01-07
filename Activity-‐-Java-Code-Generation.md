@@ -83,6 +83,17 @@ Add error handling
 ```
 - Insert or copy/paste the code if you want
 - Do this for other methods if you want, or for multiple methods in bulk
+- Review the code and ensure that it builds
+- Run the app
+
+**Step 9: Improve the Code**  
+- Highlight all the code and bring up `Inline Chat`
+```
+/fix Improve the code to use common Java coding conventions. As part of the refactoring, please configure constants, refactor code into methods, and use meaningful variable names.
+```
+- Insert or copy/paste the code if you want
+- Review the code and ensure that it builds
+- Run the app
 
 ## Summary
 In this hands-on activity, participants built a unit converter application in Java using GitHub Copilot as an AI coding assistant. Through guided prompts, they learned to integrate Copilot into their development workflow, generated code for length, temperature, and weight conversions, wrote JUnit tests, and refined AI-generated suggestions, gaining practical experience in accelerating software development with AI tools.
