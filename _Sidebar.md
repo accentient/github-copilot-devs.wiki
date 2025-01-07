@@ -15,6 +15,6 @@
   - [Prompt Engineering](Prompt-Engineering)
 - [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - Activities
-  - [Java](https://github.com/accentient/github-copilot-devs/wiki/Activity-%E2%80%90-Java-Code-Generation)
+  - [Java](Activity-‐-Java-Code-Generation)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Questions and answers](Home)
