@@ -17,7 +17,7 @@
 - Activities
   - [Visual Studio Code](Chat-Visual-Studio-Code)
   - Java
-    - (Code Completion)[Java-Code-Completion]
+    - (Code Completion)[Activity:-Java-Code-Generation]
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
   - GitHub Copilot suggestions
