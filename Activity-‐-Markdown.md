@@ -33,7 +33,7 @@ This document provides the learning objectives for a 3-hour "Introduction to Git
 - Press `Esc` once the agenda has been created
 - Press `Ctrl + Shift + V` to view the markdown
 
-**Step 4: Let GitHub Copilot Create Your Agenda**  
+**Step 4: Create Your Agenda**  
 - Add a comment at the bottom of the file
 ```
 <!--
@@ -49,7 +49,7 @@ Make the Agenda sound more exciting
 ```
 - Accept any interesting content and make any other edits
 
-**Step 6: Let GitHub Copilot Create Your Outline**  
+**Step 6: Create Your Outline**  
 - Add a comment at the bottom of the file
 ```
 <!--
@@ -67,7 +67,5 @@ Add a few endorsements for this training course by well-known AI thought leaders
 ```
 - Accept any interesting content and make any other edits
 
-<!--
-Create a table of instructors with the following columns:
--Name <tab> <tab>
--->
+**Step 8: (Optional) Save Your Document**  
+- Save your document
