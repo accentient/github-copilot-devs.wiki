@@ -17,6 +17,7 @@
 - [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - Activities
   - [Visual Studio Code](Chat-Visual-Studio-Code)
+  - [Markdown](Activity-‐-Markdown)
   - [Java](Activity-‐-Java-Code-Generation)
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
