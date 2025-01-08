@@ -89,7 +89,7 @@ Add error handling
 **Step 9: Improve the Code**  
 - Highlight all the code and bring up `Inline Chat`
 ```
-/fix Improve the code to use common Java coding conventions. As part of the refactoring, please configure constants, refactor code into methods, and use meaningful variable names.
+/fix Improve the code to use common Java coding conventions. As part of the refactoring, configure constants, refactor code into methods, and use meaningful variable names.
 ```
 - Insert or copy/paste the code if you want
 - Review the code and ensure that it builds
