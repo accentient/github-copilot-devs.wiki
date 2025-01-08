@@ -10,7 +10,7 @@
   - [VIM/NeoVIM](Vim-and-NeoVIM)
   - [Azure Data Studio](Azure-Data-Studio)
   - [Xcode](Xcode)
-- [GitHub Copilot Chat](GitHub Copilot Chat)
+- [GitHub Copilot Chat](GitHub-Copilot-Chat)
   - [Prompt Engineering](Prompt-Engineering)
 - [GitHub Copilot is Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
 - Activities
