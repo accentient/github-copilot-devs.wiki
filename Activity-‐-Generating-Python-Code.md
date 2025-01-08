@@ -47,18 +47,18 @@ Scaffold a new Python console app named PythonDemo
 ```
 # Implement kilograms to pounds conversion
 ```
-- Review the code and ensure that it builds
+- Review the code
 
 **Step 6: Implement a Client UI**  
 - Within the `Main` class, add a comment to prompt GitHub Copilot
 ```
 # Call conversion methods
 ```
-- Review the code and ensure that it builds
+- Review the code
 - Run the app
 
 **Step 7: Ask GitHub Copilot to Explain Code**  
-- Within the `UnitConverter` class, highlight a method, right-click and select `GitHub Copilot` > `Explain This`
+- Within the `UnitConverter` class, highlight a method, right-click and select `Copilot` > `Explain`
 - In the `GitHub Copilot Chat` window, ask some additional questions about the code
 ```
 Review all of the code. Is it secure?
@@ -70,7 +70,7 @@ Is the code threadsafe?
 Do you see any open source code?
 ```
 ```
-Is this code maintainable and easy to understand?
+Is this code easy to understand and maintainable?
 ```
 ```
 Are there any edge cases this code might fail to handle?
