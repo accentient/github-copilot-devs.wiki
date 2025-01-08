@@ -19,6 +19,7 @@
   - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
   - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
+  - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
   - [Pull Request Descriptions](Activity-‐-Pull-Requests)
 - Other
   - Configure GitHub Copilot in the IDE
@@ -26,7 +27,6 @@
   - GitHub Copilot suggestions
   - Human language to programming language and back
   - Programming language to programming language
-  - Fix code
   - Generate unit tests
   - Document code
 - [Safety and security](Safety and security)
