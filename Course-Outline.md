@@ -19,6 +19,7 @@
   - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
   - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
+  - [Pull Request Descriptions](Activity-‐-Pull-Requests)
 - Other
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
