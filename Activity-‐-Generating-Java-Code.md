@@ -58,7 +58,7 @@ Scaffold a new Java console app named JavaDemo
 - Run the app
 
 **Step 7: Ask GitHub Copilot to Explain Code**  
-- Within the `UnitConverter` class, highlight a method, right-click and select `GitHub Copilot` > `Explain This`
+- Within the `UnitConverter` class, highlight a method, right-click and select `Copilot` > `Explain`
 - In the `GitHub Copilot Chat` window, ask some additional questions about the code
 ```
 Review all of the code. Is it secure?
