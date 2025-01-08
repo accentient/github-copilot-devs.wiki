@@ -8,7 +8,7 @@ This activity introduces Java developers to GitHub Copilot while building a simp
 - Learn how to refine Copilot suggestions through comments and prompts
 
 ### Project
-Use GitHub Copilot to scaffold and write a simple Unit Converter console app in Java that converts length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and weight (kilograms ↔ pounds). JUnit unit tests will also be added to verify behavior.
+Use GitHub Copilot to scaffold and write a simple Unit Converter console app in Java that converts length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and weight (kilograms ↔ pounds).
 
 ### Prerequisites  
 - Java Development Kit (JDK) installed  
