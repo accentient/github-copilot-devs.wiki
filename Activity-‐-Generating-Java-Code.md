@@ -70,7 +70,7 @@ Is the code threadsafe?
 Do you see any open source code?
 ```
 ```
-Is this code maintainable and easy to understand?
+Is this code easy to understand and maintainable?
 ```
 ```
 Are there any edge cases this code might fail to handle?
