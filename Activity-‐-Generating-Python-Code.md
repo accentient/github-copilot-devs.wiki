@@ -1,11 +1,11 @@
 # Generating Python Code with GitHub Copilot
 
 ### Objective  
-This activity introduces Python developers to GitHub Copilot while building a simple Unit Converter application. The activity demonstrates how Copilot assists in generating code, providing suggestions, and reducing development time. By the end of the activity, students will:
-- Understand how to integrate and use GitHub Copilot in VS Code
-- Experience generating Python code snippets with Copilot
-- Build and test a Unit Converter application using Copilot-generated code
-- Learn how to refine Copilot suggestions through comments and prompts
+This activity introduces Python developers to GitHub Copilot while building a Unit Converter application. The activity demonstrates how Copilot assists in scaffolding projects, generating code, improving quality, and enhancing maintainability. By the end of the activity, students will:  
+- Understand how to integrate and effectively use GitHub Copilot in VS Code  
+- Experience generating and refining Python code snippets using Copilot prompts  
+- Build, test, and debug a Unit Converter application with Copilot-assisted code  
+- Learn how to enhance code quality through error handling, refactoring, and best practices with Copilot
 
 ### Project
 Use GitHub Copilot to scaffold and write a simple Unit Converter console app in Python that converts length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and weight (kilograms ↔ pounds).
@@ -77,13 +77,13 @@ Are there any edge cases this code might fail to handle?
 ```
 
 **Step 8: Add Error Handling**  
-- Within the `UnitConverter` class, highlight one of the conversion methods, right-click and select `GitHub Copilot` > `Inline Chat`
+- Within the `UnitConverter` class, highlight one of the conversion methods, right-click and select `Copilot` > `Inline Chat`
 ```
 Add error handling
 ```
-- Insert or copy/paste the code if you want
-- Do this for other methods if you want, or for multiple methods in bulk
-- Review the code and ensure that it builds
+- Accept/insert the code if you want
+- Do this for other methods if you want, or for multiple methods at once
+- Review the code
 - Run the app
 
 **Step 9: Improve the Code**  
@@ -96,4 +96,4 @@ Add error handling
 - Run the app
 
 ## Summary
-In this hands-on activity, participants built a unit converter application in Java using GitHub Copilot as an AI coding assistant. Through guided prompts, they learned to integrate Copilot into their development workflow, generated code for length, temperature, and weight conversions, wrote JUnit tests, and refined AI-generated suggestions, gaining practical experience in accelerating software development with AI tools.
+In this hands-on activity, you built a Unit Converter application in Python using GitHub Copilot as an AI coding assistant. Through guided prompts, you integrated Copilot into your development workflow, generated code for length, temperature, and weight conversions, implemented error handling, and refined AI-generated suggestions. This experience provided you with practical insights into accelerating software development with AI tools.
