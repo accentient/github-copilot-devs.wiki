@@ -54,8 +54,8 @@ Scaffold a new Java console app named JavaDemo
 ```
 // Call conversion methods
 ```
-- Review the code and ensure that it builds
-- Run the app
+- Review the code
+- Build/Run the app
 
 **Step 7: Ask GitHub Copilot to Explain Code**  
 - Within the `UnitConverter` class, highlight a method, right-click and select `Copilot` > `Explain`
@@ -83,8 +83,8 @@ Add error handling
 ```
 - Accept/insert the code if you want
 - Do this for other methods if you want, or for multiple methods at once
-- Review the code and ensure that it builds
-- Run the app
+- Review the code
+- Build/Run the app
 
 **Step 9: Improve the Code**  
 - Highlight all the code and bring up `Inline Chat`
@@ -92,8 +92,8 @@ Add error handling
 /fix Improve the code to use common Java coding conventions. As part of the refactoring, configure constants, refactor code into methods, and use meaningful variable names.
 ```
 - Insert or copy/paste the code if you want
-- Review the code and ensure that it builds
-- Run the app
+- Review the code
+- Build/Run the app
 
 ## Summary
 In this hands-on activity, you built a unit converter application in Java using GitHub Copilot as an AI coding assistant. Through guided prompts, you learned to integrate Copilot into their development workflow, generated code for length, temperature, and weight conversions, wrote JUnit tests, and refined AI-generated suggestions, gaining practical experience in accelerating software development with AI tools.
