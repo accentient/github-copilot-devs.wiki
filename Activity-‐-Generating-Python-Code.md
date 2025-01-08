@@ -55,7 +55,7 @@ Scaffold a new Python console app named PythonDemo
 # Call conversion methods
 ```
 - Review the code
-- Run the app
+- Build/Run the app
 
 **Step 7: Ask GitHub Copilot to Explain Code**  
 - Within the `UnitConverter` class, highlight a method, right-click and select `Copilot` > `Explain`
@@ -84,16 +84,16 @@ Add error handling
 - Accept/insert the code if you want
 - Do this for other methods if you want, or for multiple methods at once
 - Review the code
-- Run the app
+- Build/Run the app
 
 **Step 9: Improve the Code**  
 - Highlight all the code and bring up `Inline Chat`
 ```
 /fix Improve the code to use common Python coding conventions. As part of the refactoring, configure constants, refactor code into methods, and use meaningful variable names.
 ```
-- Insert or copy/paste the code if you want
-- Review the code and ensure that it builds
-- Run the app
+- Accept/insert the code if you want
+- Review the code
+- Build/Run the app
 
 ## Summary
 In this hands-on activity, you built a Unit Converter application in Python using GitHub Copilot as an AI coding assistant. Through guided prompts, you integrated Copilot into your development workflow, generated code for length, temperature, and weight conversions, implemented error handling, and refined AI-generated suggestions. This experience provided you with practical insights into accelerating software development with AI tools.
