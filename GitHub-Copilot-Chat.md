@@ -13,8 +13,28 @@ Developers can interact with GitHub Copilot Chat using natural language, asking 
 **Context-Aware Suggestions**
 Copilot Chat is deeply integrated into the code editor, which means it has context about the open files, current project, and even recent changes. When developers ask questions, Copilot Chat can reference the code they're working on, making its suggestions highly relevant and accurate.
 
-### Debugging and Troubleshooting  
-GitHub Copilot Chat has the ability to help debug and troubleshoot code. Developers can paste error messages into the chat and ask for assistance. Copilot Chat can often identify the root cause, suggest fixes, or even propose refactored code that addresses the issue.
+### Contextual Commands
+Contextual commands like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "Copilots" help ensure the GitHub Copilot Chat operates within the intended context.
+
+- `@github` relates to interactions with GitHub repositories, pull requests, or workflows
+- `@terminal` focuses on executing commands or debugging within the integrated terminal
+- `@vscode` targets the Visual Studio Code environment, enabling tasks such as managing settings, interacting with extensions, or handling editor-specific features
+- `@workspace` refers to the project folder or workspace currently open, allowing Copilot to access files, analyze folder structures, or suggest improvements at the project level.
+
+Contextual commands provide **Clarity**
+   - `@terminal Run the build command for this project.`  
+   - `@workspace Show me all Python files in the current folder.`  
+   - `@github Display the latest commit on the main branch.`
+
+Contextual commands provide **Precision** 
+   - `@github Create a new issue titled "Bug in login flow".`  
+   - `@vscode Format the currently open file.`  
+   - `@terminal Show the contents of the .env file.`
+
+Contextual commands provide **Efficiency**
+   - `@workspace List all TODO comments in the codebase.`  
+   - `@terminal Run the database migration script.`  
+   - `@vscode Open the settings.json file.`  
 
 ### Learning and Documentation  
 Beyond code generation and debugging, GitHub Copilot Chat serves as an educational resource. Developers can ask about best practices, clarify programming concepts, or request examples of specific implementations. It can also summarize documentation or explain code snippets, making it useful for both beginners and seasoned developers.
