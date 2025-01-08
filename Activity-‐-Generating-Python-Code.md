@@ -32,20 +32,20 @@ Scaffold a new Python console app named PythonDemo
 **Step 3: Implement Length Conversion**  
 - Within the `UnitConverter` class, add a comment to prompt GitHub Copilot
 ```
-# Implement meters to feet conversion methods
+# Implement meters to feet conversion
 ```
 - Press `Tab` and `Enter` to accept the generated code, method by method; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
 
 **Step 4: Implement Temperature Conversion**  
 - Within the `UnitConverter` class, add a comment to prompt GitHub Copilot
 ```
-# Implement temperature conversion methods
+# Implement Celsius to Fahrenheit conversion
 ```
 
 **Step 5: Implement Weight Conversion**  
 - Within the `UnitConverter` class, add a comment to prompt GitHub Copilot
 ```
-# Implement weight conversion methods
+# Implement kilograms to pounds conversion
 ```
 - Review the code and ensure that it builds
 
