@@ -81,8 +81,8 @@ Are there any edge cases this code might fail to handle?
 ```
 Add error handling
 ```
-- Insert or copy/paste the code if you want
-- Do this for other methods if you want, or for multiple methods in bulk
+- Accept/Insert the code if you want
+- Do this for other methods if you want, or for multiple methods at once
 - Review the code and ensure that it builds
 - Run the app
 
