@@ -7,6 +7,14 @@ For users with a Business or Enterprise GitHub Copilot license, prompts and sugg
 
 GitHub collects user interaction data to enhance the performance of the Copilot model and provide user support. This data consists of prompts, suggestions, and other interactions with the Copilot system. It is securely stored and managed in accordance with GitHub’s privacy policy. Interaction data is retained for up to 24 months but does not include specific prompts or suggestions.
 
+### What Data is Collected?
+GitHub Copilot processes personal data based on how Copilot is accessed and used: whether via github.com, mobile app, extensions, or one of various IDE extensions, or through features like suggestions for the command line interface (CLI), IDE code completions, or personalized chat on GitHub.com. The types of personal data processed may include:
+
+- **User Engagement Data**: This includes pseudonymous identifiers captured on user interactions with Copilot, such as accepted or dismissed completions, error messages, system logs, and product usage metrics.
+- **Prompts**: These are inputs for chat or code, along with context, sent to Copilot's AI to generate suggestions.
+- **Suggestions**: These are the AI-generated code lines or chat responses provided to users based on their prompts.
+- **Feedback Data**: This comprises real-time user feedback, including reactions (e.g., thumbs up/down) and optional comments, along with feedback from support tickets. Feedback data is retained as long as necessary.
+
 ## Public Code Matches
 One common concern surrounding GitHub Copilot is its ability to generate code that closely resembles existing code from public repositories. This has sparked ongoing discussions about the legal and ethical implications of using AI-generated code that may mirror publicly available content. This section will dive into the concept of public code matches and highlight key considerations developers should keep in mind.
 
