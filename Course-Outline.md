@@ -19,6 +19,7 @@
   - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
   - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
+  - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
   - [Pull Request Descriptions](Activity-‐-Pull-Requests)
 - Other
