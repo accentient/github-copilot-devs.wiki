@@ -1,7 +1,7 @@
 ## Table of contents
 
 - [GitHub Copilot for Developers](Home)
-  - [Course Outline](Course-Outline)
+- [Course Outline](Course-Outline)
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [How It Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
   - [Subscriptions](Subscriptions)
