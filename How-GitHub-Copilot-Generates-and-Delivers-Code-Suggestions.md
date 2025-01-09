@@ -12,7 +12,8 @@ Great answers require great context, and GitHub Copilot starts by gathering as m
 
 For example, if you're editing a file with **business logic**, having the **unit test file** open as well helps Copilot understand how the business logic should behave.  
 
-➡️ Learn more about how Copilot handles your data at the [GitHub Copilot Trust Center](https://trust.github.com).  
+**Data Encryption and Protection**
+GitHub Copilot transmits data to GitHub’s Azure tenant to generate suggestions, including both contextual data about the code and file being edited (“prompts”) and data about the user’s actions (“user engagement data”). The transmitted data is encrypted both in transit and at rest; Copilot-related data is encrypted in transit using transport layer security (TLS), and for any data we retain at rest using Microsoft Azure’s data encryption (FIPS Publication 140-2 standards).
 
 ---
 
