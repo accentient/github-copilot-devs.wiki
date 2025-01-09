@@ -40,4 +40,4 @@ Below are the course modules and resource links used in the course. We will not 
 
 ## License
 
-We provide the content in this repository for the class participants under the following [license](./LICENSE). GitHub provides the course slide deck and is not for redistribution. Atmosera provides the course outline and is not for redistribution. Accentient provides the remaining course content, which is not for redistribution. This course is not affiliated with or endorsed by GitHub or Microsoft.
+We provide the content in this repository for the class participants under the following [license](./LICENSE). GitHub provides the course slide deck. Atmosera provides the course outline. Accentient provides the remaining course content. This course is not affiliated with or endorsed by GitHub or Microsoft.
