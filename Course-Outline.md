@@ -36,7 +36,7 @@
 
 ### Not covered
 
-- Administration
+- GitHub Copilot administration
 - Enterprise features
 - Fine-tuning & custom models
 - Third-party plugin development  
