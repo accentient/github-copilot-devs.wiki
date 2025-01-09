@@ -35,3 +35,5 @@ The suggestions provided by GitHub Copilot are derived from the context of your 
 Code produced by GitHub Copilot is influenced by its training data, which includes a mix of publicly available repositories and licensed content. This means the generated code might inadvertently resemble copyrighted material. As the user, you are responsible for ensuring that your use of generated code aligns with relevant copyright laws and licensing agreements.
 
 Staying informed about these considerations will help you use GitHub Copilot responsibly and effectively while minimizing potential risks.
+
+Learn more at the GitHub Copilot [Trust Center](https://copilot.github.trust.page)
