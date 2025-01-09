@@ -32,7 +32,7 @@ Below are the course modules and resource links used in the course. We will not 
 ## How to Participate
 
 - If you have GitHub Copilot installed in VS Code, you can follow along with the instructor during both scripted and unscripted demos
-- If you do **NOT** have GitHub Copilot installed, then merely watch the demos, and use the recording and courseware to work through the demos on your own following the session
+- If you do NOT have GitHub Copilot installed, then merely watch the demos, and use the recording and courseware to work through the demos on your own following the session
 - Here are [instructions](https://code.visualstudio.com/docs/copilot/setup-simplified) for using GitHub Copilot in VS Code (including details about [GitHub Copilot Free](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/about-github-copilot-free))
 
 ## Course Creator
