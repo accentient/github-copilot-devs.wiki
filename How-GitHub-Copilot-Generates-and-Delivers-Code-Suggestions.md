@@ -34,7 +34,7 @@ If the prompt passes these checks, it’s sent to the LLM for processing.
 
 At the heart of GitHub Copilot is an **LLM hosted on GitHub-owned Azure servers**. This AI model, developed by OpenAI, has been trained on a vast dataset of public text and source code, including public GitHub repositories.  
 
-### **How Copilot Handles Your Data:**  
+#### **How Copilot Handles Your Data:**  
 - **In the Code Editor:** Prompts aren’t stored after generating suggestions. Individual users can also **opt out of sharing prompts** for fine-tuning purposes.  
 - **Outside the Editor (CLI, Mobile, or GitHub.com Chat):** Conversations and session history persist for continuity across sessions but **aren’t used for training the LLM**.  
 
@@ -49,7 +49,7 @@ Before Copilot sends a suggestion back to you, it goes through another round of 
 - **Sensitive Information:** Copilot removes unique identifiers, such as email addresses, IPs, and hard-coded credentials.  
 - **Public Code Matching (Optional):** If enabled by an admin, responses are compared against public code on GitHub to prevent matches.  
 
-### **How Public Code Matching Works:**  
+#### **How Public Code Matching Works:**  
 - Suggestions over **~150 characters** are stripped of whitespace and compared against public GitHub code.  
 - If a match is found and filtering is enabled, the suggestion is discarded, and Copilot generates a new one.  
 
@@ -64,8 +64,4 @@ Once a suggestion clears all checks, it’s sent back to you:
 - In **code editors**, you might see multiple suggestions and can accept, reject, or refine them.  
 - In some IDEs (e.g., VS Code, Visual Studio, JetBrains), you can even accept suggestions **word-by-word** for finer control.  
 
-And with that, the cycle starts over again — Copilot uses your interactions to build better prompts and refine future suggestions.  
-
----
-
-As you can see, GitHub Copilot isn’t just a code assistant — it’s a productivity multiplier. Studies show it can **boost developer productivity by up to 55% on well-defined tasks**. But speed is just one benefit. Understanding how your team interacts with Copilot — through surveys, developer feedback, and observing downstream impacts — can give you a clearer picture of its overall value.  
+And with that, the cycle starts over again — Copilot uses your interactions to build better prompts and refine future suggestions.
