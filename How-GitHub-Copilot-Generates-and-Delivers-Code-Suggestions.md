@@ -65,4 +65,10 @@ Once a suggestion clears all checks, it’s sent back to you:
 - In **code editors**, you might see multiple suggestions and can accept, reject, or refine them.  
 - In some IDEs (e.g., VS Code, Visual Studio, JetBrains), you can even accept suggestions **word-by-word** for finer control.  
 
+#### Suggestions Are Generated Using Probabilistic Determination:
+- GitHub Copilot’s AI models are trained on public code but do not store or copy code; suggestions are probabilistic predictions  
+- For code suggestions, Copilot analyzes the code around your cursor and other open files to provide context. 
+- In the code editor, chat suggestions are based on your prompt, active document, code selection, and workspace details like frameworks and dependencies
+- On GitHub.com, chat suggestions combine your prompt with previous prompts, open GitHub pages, and additional context like codebase or search results
+
 And with that, the cycle starts over again — Copilot uses your interactions to build better prompts and refine future suggestions.
