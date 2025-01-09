@@ -13,18 +13,16 @@ Below are the course modules and resource links used in the course. We will not 
 - Improve code quality with GitHub Copilot
 - Integrate GitHub Copilot into daily workflow
 - Customize GitHub Copilot outputs
-- Ethical Considerations and limitations
+- Ethical considerations and limitations
 - Collaborate with GitHub Copilot in team settings
-- Advanced features and tips
-- Troubleshoot and optimize GitHub Copilot performance
 - Keep up to date with GitHub Copilot developments
 
 ## Schedule
 - Session is approximately 3 hours
 - 10 minute breaks each hour
-- First 2.5 hours is a mix of lecture and code-along demos
-- Last 30 mins is Q&A
-- There are no independent labs, but the demos are scripted so you can follow along or explore them on your own following the session
+- A mix of lecture and code-along demos
+- Ask questions anytime
+- No independent labs, but demos are scripted so you can follow along or explore them on your own
 
 ## Materials
 
@@ -36,6 +34,9 @@ Below are the course modules and resource links used in the course. We will not 
 - If you have GitHub Copilot installed in VS Code, you can follow along with the instructor during both scripted and unscripted demos
 - If you do **NOT** have GitHub Copilot installed, then merely watch the demos, and use the recording and courseware to work through the demos on your own following the session
 - Here are [instructions](https://code.visualstudio.com/docs/copilot/setup-simplified) for using GitHub Copilot in VS Code (including details about [GitHub Copilot Free](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/about-github-copilot-free))
+
+## Course Creator
+![image](https://github.com/user-attachments/assets/81a7f391-baac-45cf-b3c3-9b1349cacfc3)
 
 ## License
 
