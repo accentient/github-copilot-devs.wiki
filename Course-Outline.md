@@ -32,3 +32,11 @@
 - [Safety and security](Safety and security)
 - Questions and answers
 - Conclusion
+
+### Not covered
+
+- Administration
+- Enterprise features
+- Fine-tuning & custom models
+- Third-party plugin development  
+- Case studies & statistics
