@@ -25,9 +25,15 @@ Once Copilot builds a prompt, it’s sent securely to a **proxy server hosted on
 - **Relevance:** Ensuring the question aligns with coding and software development.  
 - **Security Checks:** Blocking attempts to manipulate Copilot into revealing restricted information.  
 
-If the prompt passes these checks, it’s sent to the LLM for processing.  
+If the prompt passes these checks, it’s sent to the LLM for processing.
 
 **Note:** Prompts are routed based on regional server capacity, so traffic might not always stay within a specific region.  
+
+#### Mitigating Risk
+GitHub Copilot includes an optional code referencing filter to detect and suppress certain suggestions that match public code on GitHub.
+- GitHub has created a duplication detection filter to detect and suppress suggestions that contain code segments over a certain length that match public code on GitHub. This filter can be enabled by the administrator for your enterprise and it can apply for all organizations within your enterprise, or the administrator can defer control to individual organizations. 
+- With the filter enabled, Copilot checks code suggestions for matches or near-matches against public code on GitHub of 65 lexemes or more (on average,150 characters). If there is a match, the suggestion will not be shown to the user.
+- In addition to off-topic, harmful, and offensive output filters, GitHub Copilot also scans the outputs for vulnerable code.
 
 ---
 
