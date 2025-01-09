@@ -1,4 +1,5 @@
 GitHub Copilot works seamlessly across different platforms — whether you're in a code editor, using the command line, using the mobile app, or chatting on GitHub.com. Behind the scenes, it follows a well-structured pipeline made up of user input, context enrichment tools, prompt construction, and the large language model (LLM) at its core.
+
 ![image](https://github.com/user-attachments/assets/944c0744-39b1-4781-a392-abb77d692d89)
 ---
 ## 1. Gathering Context and Building a Prompt  
