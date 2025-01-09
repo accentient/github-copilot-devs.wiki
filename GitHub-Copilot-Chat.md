@@ -1,6 +1,8 @@
 ## GitHub Copilot Chat
 
-GitHub Copilot Chat is an AI-powered coding assistant integrated directly into development environments like Visual Studio Code, Visual Studio, GitHub Mobile App, and GitHub’s web interface. Built on OpenAI's advanced language models, Copilot Chat enhances developer productivity by enabling conversational interactions with AI while coding. Unlike traditional autocomplete tools, Copilot Chat allows developers to ask questions, troubleshoot errors, generate code snippets, and understand complex codebases through an intuitive chat interface.
+GitHub Copilot Chat is an AI-powered coding assistant integrated directly into development environments like Visual Studio Code, Visual Studio, GitHub Mobile App, and GitHub’s web interface. Copilot Chat enhances developer productivity by enabling conversational interactions with AI while coding. Unlike traditional autocomplete tools, Copilot Chat allows developers to ask questions, troubleshoot errors, generate code snippets, and understand complex codebases through an intuitive chat interface.
+
+_You can think of GitHub Copilot Chat as your **research assistant**, to GitHub Copilot being your **coding assistant**._
 
 ![image](https://github.com/user-attachments/assets/5a061a48-5ad9-42b8-974f-011e321a626c)
 ![image](https://github.com/user-attachments/assets/982ddea2-8fa8-471a-b709-6becf8a4d52e)
