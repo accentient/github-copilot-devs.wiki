@@ -31,4 +31,10 @@ In software development, regardless of the programming language, the process inv
 - **Inconsistent Quality**: The quality of suggestions can vary, and sometimes the generated code might not be optimal or follow best practices
 - **Privacy Concerns**:There may be concerns about data privacy and how the code and context are used by the AI to generate suggestions.
 
+## GitHub Copilot Won't Replace Developers
+GitHub Copilot is a tool intended to make developers more efficient. It’s not intended to replace developers, who should continue to apply the same sorts of safeguards and diligence they would apply with regard to any third-party code of unknown origin.
+
+- The product is called “Copilot” not “Autopilot” and it’s not intended to generate suggestions without oversight. You should use exactly the same sorts of safeguards and diligence with Copilot’s suggestions as you would use with any third-party code.
+- Identifying best practices for use of third party code is beyond the scope of this section. That said, whatever practices your organization currently uses – rigorous functionality testing, code scanning, security testing, etc. – you should continue these policies with Copilot’s suggestions. Moreover, you should make sure your code editor or editor does not automatically compile or run generated code before you review it.
+
 In essence, GitHub Copilot is a powerful tool for enhancing developer efficiency and creativity, but it requires responsible usage, validation, and oversight to maximize its benefits while mitigating potential risks. These limitations and concerns should be considered when integrating GitHub Copilot into your development workflow.
