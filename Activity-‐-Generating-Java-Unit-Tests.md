@@ -11,27 +11,54 @@ This activity introduces Java developers to GitHub Copilot while building a simp
 Use GitHub Copilot to scaffold and write a simple Unit Converter console app in Java that converts length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and weight (kilograms ↔ pounds).
 
 ### Prerequisites  
-- Java Development Kit (JDK) installed  
+- Java Development Kit (JDK) installed
+- JUnit downloaded and libraries made available
 - VS Code or IntelliJ IDEA with GitHub Copilot enabled
 - Active GitHub Copilot subscription
 
 ## Steps  
-**Step 1: Project setup**  
-- Create a new Java project named JavaUTDemo
+**Step 1: Project setup**
+- Create a new Java project named `JavaUTDemo`
 - Add/Open `Main.java` and replace the code with this:
 ```
-class UnitConverter {
+public class Main {
+    public static void main(String[] args) {
+        // Clear terminal window (commented out as it may not work on all systems)
+        System.out.print("\033[H\033[2J");
+        System.out.flush();
+
+        UnitConverter converter = new UnitConverter();
+        testConvertMetersToFeet(converter, 10);
+        testConvertCelsiusToFahrenheit(converter, 25);
+        testConvertInchesToCentimeters(converter, 5);
+    }
+
+    private static void testConvertMetersToFeet(UnitConverter converter, double meters) {
+        double feet = converter.convertMetersToFeet(meters);
+        System.out.println(meters + " meters is " + feet + " feet.");
+    }
+
+    private static void testConvertCelsiusToFahrenheit(UnitConverter converter, double celsius) {
+        double fahrenheit = converter.convertCelsiusToFahrenheit(celsius);
+        System.out.println(celsius + " degrees Celsius is " + fahrenheit + " degrees Fahrenheit.");
+    }
+
+    private static void testConvertInchesToCentimeters(UnitConverter converter, double inches) {
+        double centimeters = converter.convertInchesToCentimeters(inches);
+        System.out.println(inches + " inches is " + centimeters + " centimeters.");
+    }
+}
+```
+- Add `UnitConverter.java` and replace the code with this:
+```
+public class UnitConverter {
     // Implement length conversion methods
     public double convertMetersToFeet(double meters) {
-        if (meters < 0) {
-            throw new IllegalArgumentException("Meters value cannot be negative");
-        }
         return meters * 3.28084;
     }
     public double convertFeetToMeters(double feet) {
         return feet / 3.28084;
     }
-
     // Implement temperature conversion methods
     public double convertCelsiusToFahrenheit(double celsius) {
         return (celsius * 9 / 5) + 32;
@@ -39,7 +66,6 @@ class UnitConverter {
     public double convertFahrenheitToCelsius(double fahrenheit) {
         return (fahrenheit - 32) * 5 / 9;
     }
-
     // Implement length conversion methods
     public double convertInchesToCentimeters(double inches) {
         return inches * 2.54;
@@ -48,46 +74,15 @@ class UnitConverter {
         return centimeters / 2.54;
     }
 }
-
-public class Main {
-    // Create a Main method
-    public static void main(String[] args) {
-        // Clear terminal window
-        System.out.print("\033[H\033[2J");
-        System.out.flush();
-
-        UnitConverter converter = new UnitConverter();
-        testLengthConversion(converter, 10);
-        testTemperatureConversion(converter, 25);
-        testLengthConversionInchesToCentimeters(converter, 5);
-    }
-
-    private static void testLengthConversion(UnitConverter converter, double meters) {
-        double feet = converter.convertMetersToFeet(meters);
-        System.out.println(meters + " meters is " + feet + " feet.");
-    }
-
-    private static void testTemperatureConversion(UnitConverter converter, double celsius) {
-        double fahrenheit = converter.convertCelsiusToFahrenheit(celsius);
-        System.out.println(celsius + " degrees Celsius is " + fahrenheit + " degrees Fahrenheit.");
-    }
-
-    private static void testLengthConversionInchesToCentimeters(UnitConverter converter, double inches) {
-        double centimeters = converter.convertInchesToCentimeters(inches);
-        System.out.println(inches + " inches is " + centimeters + " centimeters.");
-    }
-}
 ```
-- Review the code
-- Build/Run the app
+- Build/run the app
 
-
-**Step 3: Implement Length Conversion**  
-- Within the `UnitConverter` class, add a comment to prompt GitHub Copilot
+**Step 2: Create Length Conversion Unit Tests**  
+- Highlight the `convertMetersToFeet` method body, right-click and select `Copilot` > `Chat`
 ```
-// Implement length conversion methods
+Create a unit test
 ```
-- Press `Tab` and `Enter` to accept the generated code, method by method; or, press `Alt + ]` or `Alt + [` to see the next or previous suggestion. You can also press `Ctrl + Enter` to open a new tab showing multiple suggestions. To accept a suggestion, below the suggestion, click Accept suggestion NUMBER. To reject all suggestions, close the tab.
+- Follow the instructions to create the unit test
 
 **Step 4: Implement Temperature Conversion**  
 - Within the `UnitConverter` class, add a comment to prompt GitHub Copilot
