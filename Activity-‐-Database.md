@@ -1,7 +1,7 @@
 # Create a Database with GitHub Copilot
 
 ### Objective  
-The objective of this activity is to give students the skills to use GitHub Copilot for creating and populating a SQL Server database by leveraging Copilot's smart suggestions and real-time guidance.
+The objective of this activity is to give students the skills to use GitHub Copilot for creating, refining, and populating a SQL Server database by leveraging Copilot's smart suggestions and real-time guidance throughout the development process.
 
 ### Prerequisites  
 - Visual Studio Code with GitHub Copilot enabled
@@ -55,7 +55,12 @@ Create titles based on AI and GitHub Copilot
 - Ask GitHub Copilot to create a comprehensive view:
 ```
 Create a view showing authors and related book sales
+```
+```
+Select all rows from the new view
+```
 - Accept the code changes
+- (Optional) Run the script to generate the database and sample data
 
 ## Summary
-In this activity, you learned how to use GitHub Copilot to efficiently create and format a Markdown document with AI-generated suggestions and real-time guidance. You explored Copilot's capabilities to scaffold projects, generate learning objectives, refine agendas, create outlines, and add creative content, making the document creation process smoother and more productive.
+In this activity, you learned how to use GitHub Copilot to efficiently create and refine a SQL script for a Bookstore database with AI-generated suggestions and real-time guidance. You explored Copilot's capabilities to scaffold a database, add safeguards, expand schema fields, generate and improve sample data, and create comprehensive views, making the database development process smoother and more productive.
