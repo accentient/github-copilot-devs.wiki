@@ -1,14 +1,14 @@
 # Generating Java Unit Tests with GitHub Copilot
 
-### Objective  
-`This activity introduces Java developers to GitHub Copilot while building a simple Unit Converter application. The activity demonstrates how Copilot assists in generating code, providing suggestions, and reducing development time. By the end of the activity, students will:`
-`- Understand how to integrate and use GitHub Copilot in VS Code or IntelliJ`
-`- Experience generating Java code snippets with Copilot`
-`- Build and test a Unit Converter application using Copilot-generated code`
-`- Learn how to refine Copilot suggestions through comments and prompts`
+### Objective
+This activity focuses on testing and debugging practices while building a Unit Converter application in Java with GitHub Copilot. Participants will explore how GitHub Copilot assists in generating unit tests, handling boundary conditions, and debugging issues efficiently. By the end of the activity, participants will:
+- Understand how to integrate and use GitHub Copilot for testing and debugging in Java
+- Experience generating and running unit tests for various conversion methods with GitHub Copilot
+- Learn how to address boundary conditions and refine GitHub Copilot-generated suggestions
+- Debug and fix broken code using GitHub Copilot insights to enhance application reliability
 
 ### Project
-`Use GitHub Copilot to scaffold and write a simple Unit Converter console app in Java that converts length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and weight (kilograms ↔ pounds).`
+Use GitHub Copilot to build and test a Unit Converter console app in Java, focusing on length (meters ↔ feet), temperature (Celsius ↔ Fahrenheit), and length (inches ↔ centimeters) conversions with comprehensive unit tests.
 
 ### Prerequisites  
 - Java Development Kit (JDK) installed
@@ -127,4 +127,4 @@ Why did this unit test fail?
 - Implement the fix and re-run all unit tests
 
 ## Summary
-In this hands-on activity, you built a unit converter application in Java using GitHub Copilot as an AI coding assistant. Through guided prompts, you learned to integrate Copilot into their development workflow, generated code for length, temperature, and weight conversions, wrote JUnit tests, and refined AI-generated suggestions, gaining practical experience in accelerating software development with AI tools.
+In this hands-on activity, you developed a Unit Converter application in Java with the help of GitHub Copilot as an AI coding assistant. The activity focused on testing and debugging, where you created and implemented methods for length and temperature conversions, wrote comprehensive unit tests for different scenarios, and used AI-generated suggestions to refine and debug the application. This approach highlighted the importance of testing in improving software quality and showcased how AI tools can enhance the efficiency of software development.
