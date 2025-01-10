@@ -8,7 +8,7 @@ The extension is designed to be intuitive and non-intrusive, allowing you to acc
 ## GitHub Copilot Chat Extension
 The GitHub Copilot Chat extension for Visual Studio Code takes the integration a step further by providing an interactive chat interface within the editor. This feature allows developers to ask questions, get explanations, and receive code suggestions in a conversational manner. By leveraging natural language processing, the chat extension can understand and respond to queries about code snippets, debugging issues, and best practices. This makes it an invaluable tool for learning new concepts, troubleshooting problems, and enhancing overall coding efficiency. The chat interface is designed to be user-friendly and integrates seamlessly with the existing GitHub Copilot functionality, offering a comprehensive AI-powered coding assistant experience.
 
-## Keeping the Two Extensions in Sync
+### Keeping the Two Extensions in Sync
 It's important to keep the GitHub Copilot and GitHub Copilot Chat extensions updated together to ensure they work smoothly and efficiently. Updates often bring performance improvements, bug fixes, and new features that enhance how the extensions function. By keeping both extensions up to date, you can make sure that the AI suggestions and the chat interface work well together. This helps avoid compatibility issues and ensures that any improvements or fixes are applied consistently, providing a better overall experience.
 
 ## Keyboard Shortcuts (Windows and Linux)
