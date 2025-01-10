@@ -16,6 +16,7 @@
 - Activities
   - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
   - [Markdown](Activity-‐-Markdown)
+  - [Database Generation](Activity-‐-Database)
   - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
   - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
