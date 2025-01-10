@@ -17,7 +17,7 @@ It's important to keep the GitHub Copilot and GitHub Copilot Chat extensions upd
 - Show Next Suggestion: `Alt` + `]`
 - Show Previous Suggestion: `Alt` + `[`
 - Trigger Suggestion Manually: `Alt` + `\`
-- Open Copilot Panel: `Ctrl` + `Enter`
+- Open Copilot Suggestions Panel: `Ctrl` + `Enter`
 - Open Copilot Chat: `Ctrl` + `Alt` + `I`
 - Open Copilot Quick Chat: `Ctrl` + `Shift` + `Alt` + `L`
 - Start Inline Chat: `Ctrl` + `I`
