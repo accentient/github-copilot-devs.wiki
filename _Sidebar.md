@@ -25,4 +25,4 @@
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
   - [Pull Request Descriptions](Activity-‐-Pull-Requests)
 - [Privacy and Safety](Privacy-and-Safety)
-- [Questions and answers](Home)
+- [Conclusion](Conclusion)
