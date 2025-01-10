@@ -16,7 +16,36 @@ Developers can interact with GitHub Copilot Chat using natural language, asking 
 Copilot Chat is deeply integrated into the code editor, which means it has context about the open files, current project, and even recent changes. When developers ask questions, Copilot Chat can reference the code they're working on, making its suggestions highly relevant and accurate.
 
 ### Slash Commands
-Contextual commands like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "Copilots" help ensure the GitHub Copilot Chat operates within the intended context.
+GitHub Copilot slash commands are specialized commands that you can type directly into your editor, usually prefixed by a `/`, to interact with GitHub Copilot or guide its behavior while generating code. These commands are typically used to improve productivity, direct Copilot's responses, or customize the output it generates.
+
+Thank you for pointing that out! **`/find`** is another useful GitHub Copilot command, so let’s add it with a proper explanation and ensure the list is complete, consistent, and alphabetically sorted.
+
+---
+
+### Fully Updated and Alphabetically Sorted List of GitHub Copilot Slash Commands
+
+- **`/ask`** - Allows you to ask Copilot questions about code, tasks, or specific problems, prompting it to provide detailed answers or suggestions
+- **`/create`** - Generates new code, files, or resources based on a given description or context
+- **`/document`** - Generates comments or documentation (e.g., docstrings) for the selected code
+- **`/explain`** - Provides a detailed explanation of the selected code or function
+- **`/explain_regex`** - Explains the components and purpose of a regular expression
+- **`/explain_terminal`** - Explains a terminal command or shell script line by line, providing insights into its purpose and behavior
+- **`/find`** - Locates specific pieces of code, patterns, or functionality in the project based on a query or description
+- **`/fix`** - Suggests fixes or improvements for the selected code, such as resolving errors or addressing inefficiencies
+- **`/generate`** - Generates new code based on a specific task or problem description
+- **`/optimize`** - Suggests improvements to enhance the performance, efficiency, or scalability of the selected code
+- **`/refactor`** - Refactors or cleans up code to make it more readable and maintainable
+- **`/review`** - Reviews the selected code and provides feedback or suggestions for improvements
+- **`/scaffold`** - Generates a basic structure or boilerplate for a project, class, or function based on a description
+- **`/summarize`** - Provides a high-level summary of a larger code block or file
+- **`/test`** - Generates test cases or unit tests for the selected function or block of code
+- **`/translate`** - Converts code from one programming language to another
+
+---
+
+Thanks for ensuring the list is thorough! 😊 Let me know if there are any more commands to include.
+
+Slash commands are context-sensitive and depend on the editor or environment you're using. They typically work in editors like Visual Studio Code when GitHub Copilot is enabled. If you want to know which commands are available in your specific setup, you can refer to GitHub Copilot's documentation or experiment within your editor.
 
 ### GitHub Copilot Extensions
 GitHub Copilot Chat extensions like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "chat participants" or "copilots" help ensure the GitHub Copilot Chat operates within the intended context.
