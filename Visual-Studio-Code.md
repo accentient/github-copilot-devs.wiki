@@ -11,4 +11,15 @@ The GitHub Copilot Chat extension for Visual Studio Code takes the integration a
 ## Keeping the Two Extensions in Sync
 It's important to keep the GitHub Copilot and GitHub Copilot Chat extensions updated together to ensure they work smoothly and efficiently. Updates often bring performance improvements, bug fixes, and new features that enhance how the extensions function. By keeping both extensions up to date, you can make sure that the AI suggestions and the chat interface work well together. This helps avoid compatibility issues and ensures that any improvements or fixes are applied consistently, providing a better overall experience.
 
+## Keyboard Shortcuts
+- Accept Inline Suggestion: `Tab`
+- Dismiss Inline Suggestion: `Esc`
+- Trigger Suggestion Manually: `Alt + \` (Windows/Linux) or `Option + \` (Mac) 
+- Show Next Suggestion: `Alt + ]` (Windows/Linux) or `Option + ]` (Mac)
+- Show Previous Suggestion: `Alt + [` (Windows/Linux) or `Option + [` (Mac)
+- Open Copilot Panel: `Ctrl + Enter` (Windows/Linux) or `Control + Enter` (Mac)
+- Open Copilot Chat: `Ctrl + Alt + I` (Windows/Linux) or `Control + Option + I` (Mac)
+- Open Copilot Quick Chat: `Ctrl + Shift + Alt + L` (Windows/Linux) or `Shift + Option + Command + L` (Mac)
+- Start Inline Chat: `Ctrl + I` (Windows/Linux) or `Command + I` (Mac)
+
 Here are [instructions](https://code.visualstudio.com/docs/copilot/setup-simplified) for using GitHub Copilot in VS Code.
