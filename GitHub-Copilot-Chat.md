@@ -18,27 +18,29 @@ Copilot Chat is deeply integrated into the code editor, which means it has conte
 ### Slash Commands
 GitHub Copilot slash commands are specialized commands that you can type directly into your editor, usually prefixed by a `/`, to interact with GitHub Copilot or guide its behavior while generating code. These commands are typically used to improve productivity, direct Copilot's responses, or customize the output it generates.
 
-Thank you for pointing that out! **`/find`** is another useful GitHub Copilot command, so let’s add it with a proper explanation and ensure the list is complete, consistent, and alphabetically sorted.
-
----
-
-### Fully Updated and Alphabetically Sorted List of GitHub Copilot Slash Commands
-
-- **`/ask`** - Allows you to ask Copilot questions about code, tasks, or specific problems, prompting it to provide detailed answers or suggestions
+- **`/ask`** - Ask GitHub Copilot a question about code, tasks, or specific problems, prompting it to provide detailed answers or suggestions
+- **`/clear`** - Start a new chat
 - **`/create`** - Generates new code, files, or resources based on a given description or context
 - **`/document`** - Generates comments or documentation (e.g., docstrings) for the selected code
-- **`/explain`** - Provides a detailed explanation of the selected code or function
+- **`/explain`** - Explain how code in your active editor works
 - **`/explain_regex`** - Explains the components and purpose of a regular expression
-- **`/explain_terminal`** - Explains a terminal command or shell script line by line, providing insights into its purpose and behavior
+- **`/explain terminal`** - Explains a terminal command or shell script line by line, including its purpose and behavior
 - **`/find`** - Locates specific pieces of code, patterns, or functionality in the project based on a query or description
-- **`/fix`** - Suggests fixes or improvements for the selected code, such as resolving errors or addressing inefficiencies
+- **`/fix`** - Propose a fix for the selected code
+- **`/fixTestFailure`** - Propose a fixe for the failing test
 - **`/generate`** - Generates new code based on a specific task or problem description
-- **`/optimize`** - Suggests improvements to enhance the performance, efficiency, or scalability of the selected code
+- **`/make`** - Make changes to existing code, file, or project
+- **`/new`** or **`/scaffold`**- Scaffold code for a new file or project in a workspace
+- **`/newNotebook`** - Create a new Jupyter Notebook
+- **`/optimize`** - Suggests improvements to enhance the performance, efficiency, or scalability of the code or project
+- **`/propose `** - Suggest a fix or solution for problems in code
 - **`/refactor`** - Refactors or cleans up code to make it more readable and maintainable
 - **`/review`** - Reviews the selected code and provides feedback or suggestions for improvements
-- **`/scaffold`** - Generates a basic structure or boilerplate for a project, class, or function based on a description
+- **`/search`** - Generate query parameters for a workspace search
+- **`/setupTests`** - Set up tests in your project
+- **`/startDebugging`** - Generate launch config and start debugging (VS Code)
 - **`/summarize`** - Provides a high-level summary of a larger code block or file
-- **`/test`** - Generates test cases or unit tests for the selected function or block of code
+- **`/test`** or **`/tests`** - Generates unit tests for the selected code
 - **`/translate`** - Converts code from one programming language to another
 
 ---
