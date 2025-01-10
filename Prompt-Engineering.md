@@ -130,3 +130,5 @@ Refine your prompts based on Copilot’s responses. If the initial response is n
 Understanding the relationship between prompts and completions is fundamental to effectively using GitHub Copilot. A well-crafted prompt leads to a high-quality response, making prompt engineering a crucial skill in leveraging the power of Copilot. Whether you are generating code, seeking explanations, or performing specific tasks, mastering the art of prompt creation will significantly enhance your interactions with GitHub Copilot.
 
 Effective prompt construction is an iterative process that involves testing, refining, and adapting based on the responses received. By applying these techniques, you can create prompts that guide GitHub Copilot to produce accurate, relevant, and high-quality responses. Experiment with different strategies and continue refining your approach to master the art of prompt engineering.
+
+Check out this free course on [Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
