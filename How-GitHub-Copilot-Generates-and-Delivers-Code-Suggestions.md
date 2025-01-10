@@ -12,10 +12,13 @@ Great answers require great context, and GitHub Copilot starts by gathering as m
 
 For example, if you're editing a file with **business logic**, having the **unit test file** open as well helps Copilot understand how the business logic should behave.  
 
-**Data Encryption and Protection**
-GitHub Copilot transmits data to GitHub’s Azure tenant to generate suggestions, including both contextual data about the code and file being edited (“prompts”) and data about the user’s actions (“user engagement data”). The transmitted data is encrypted both in transit and at rest; Copilot-related data is encrypted in transit using transport layer security (TLS), and for any data we retain at rest using Microsoft Azure’s data encryption (FIPS Publication 140-2 standards).
+**Using Your Code to Provide Suggestions**
 
----
+GitHub Copilot generates code suggestions by temporarily transferring elements of your code editor's context, such as file content and related metadata, to GitHub's servers for processing. This data, encrypted in transit and at rest, is used to create and return suggestions via a model hosted on Microsoft Azure. In real-time use within the code editor, the prompt and suggestions are discarded after processing, while prompts used outside the editor are stored for up to 28 days. The process ensures security while enabling accurate and context-aware coding assistance.
+
+**Data Encryption and Protection**
+
+GitHub Copilot transmits data to GitHub’s Azure tenant to generate suggestions, including both contextual data about the code and file being edited (“prompts”) and data about the user’s actions (“user engagement data”). The transmitted data is encrypted both in transit and at rest; Copilot-related data is encrypted in transit using transport layer security (TLS), and for any data we retain at rest using Microsoft Azure’s data encryption (FIPS Publication 140-2 standards).
 
 ## **2. Validating the Prompt for Safety and Relevance**  
 
@@ -71,10 +74,13 @@ Once a suggestion clears all checks, it’s sent back to you:
 - In **code editors**, you might see multiple suggestions and can accept, reject, or refine them.  
 - In some IDEs (e.g., VS Code, Visual Studio, JetBrains), you can even accept suggestions **word-by-word** for finer control.  
 
-#### Suggestions Are Generated Using Probabilistic Determination:
+**Suggestions Are Generated Using Probabilistic Determination**
 - GitHub Copilot’s AI models are trained on public code but do not store or copy code; suggestions are probabilistic predictions  
 - For code suggestions, Copilot analyzes the code around your cursor and other open files to provide context. 
 - In the code editor, chat suggestions are based on your prompt, active document, code selection, and workspace details like frameworks and dependencies
 - On GitHub.com, chat suggestions combine your prompt with previous prompts, open GitHub pages, and additional context like codebase or search results
+
+**Retaining Your Prompts**
+The GitHub Copilot extension in the code editor does not retain your prompts after providing suggestions unless you’re a Copilot Pro or Free subscriber who has opted in. Content from your editor is temporarily transferred to GitHub’s servers to assess context and provide suggestions, then deleted shortly after. GitHub Copilot Business and Enterprise data is never used to train the model.
 
 And with that, the cycle starts over again — Copilot uses your interactions to build better prompts and refine future suggestions.
