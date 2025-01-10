@@ -15,7 +15,7 @@ GitHub Copilot processes personal data based on how Copilot is accessed and used
 - **Suggestions**: These are the AI-generated code lines or chat responses provided to users based on their prompts.
 - **Feedback Data**: This comprises real-time user feedback, including reactions (e.g., thumbs up/down) and optional comments, along with feedback from support tickets. Feedback data is retained as long as necessary.
 
-#### Relevant Settings
+**Relevant Settings**
 These settings are important as they contribute to the continuous improvement of GitHub's services and AI capabilities, ensuring users benefit from more precise and efficient tools. For more details, you can refer to the relevant GitHub documentation: [GitHub Models](https://docs.github.com/en/enterprise-cloud@latest/github-models) and [Best practices for preventing data leaks in your organization](https://docs.github.com/en/enterprise-cloud@latest/code-security/getting-started/best-practices-for-preventing-data-leaks-in-your-organization).
 
 - The setting "Allow GitHub to use my data for product improvements" allows GitHub to utilize your data, such as usage patterns and interactions, to enhance the product and its features. The default setting is typically enabled, helping GitHub improve the overall user experience by refining functionalities and addressing common issues.
