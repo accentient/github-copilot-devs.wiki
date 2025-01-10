@@ -8,4 +8,15 @@ GitHub Copilot is also constantly improving, with regular updates that add new f
 
 With Visual Studio 2022 version 17.10, GitHub Copilot and GitHub Copilot Chat are available to install as a single experience that combines both Copilot and Copilot Chat into one package. The unified GitHub Copilot experience is included as a built-in, recommended component by default in all workloads and is available through the Visual Studio Installer. For previous versions, GitHub Copilot and GitHub Copilot Chat are available as two separate extensions.
 
-Here are [instructions](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-install-and-states) for using GitHub Copilot in Visual Studio.
+## Keyboard Shortcuts (Windows and Linux)
+- Accept Inline Suggestion: `Tab`
+- Dismiss Inline Suggestion: `Esc`
+- Show Next Suggestion: `Alt` + `]`
+- Show Previous Suggestion: `Alt` + `[`
+- Trigger Suggestion Manually: `Alt` + `\`
+- Open Copilot Suggestions Panel: `Ctrl` + `Enter`
+- Open Copilot Chat: `Ctrl` + `Alt` + `I`
+- Open Copilot Quick Chat: `Ctrl` + `Shift` + `Alt` + `L`
+- Start Inline Chat: `Ctrl` + `I`
+
+Here are additional [instructions](https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-install-and-states) for using GitHub Copilot in Visual Studio.
