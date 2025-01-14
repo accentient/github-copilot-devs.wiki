@@ -24,6 +24,6 @@
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
   - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
-  - [Pull Request Descriptions](Activity-‐-Pull-Requests)
+  - [Pull Requests (Github.com)](Activity-‐-Pull-Requests)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Conclusion](Conclusion)
