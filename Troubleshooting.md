@@ -21,7 +21,9 @@ Sometimes, even after typing comments or code, GitHub Copilot doesn’t provide 
 > Try typing more context, such as a keyword like `def` (for Python functions). This can "wake up" Copilot, prompting it to generate suggestions.
 
 Copilot may repeat previous suggestions or generate incorrect results—a phenomenon known as the "hallucination" effect.  
-> Use your developer judgment. Experienced developers can guide Copilot by providing clearer context through comments or keywords. However, less experienced developers may struggle if they don’t recognize when Copilot’s output is incorrect. This underscores the importance of using Copilot as an assistant rather than a replacement for human expertise. Be specific about the problem, not the solution.
+> Use your developer judgment. Experienced developers can guide Copilot by providing clearer context through comments or keywords. However, less experienced developers may struggle if they don’t recognize when Copilot’s output is incorrect. This underscores the importance of using Copilot as an assistant rather than a replacement for human expertise.
+
+> **Be specific about the problem, not the solution**
 
 ---
 
