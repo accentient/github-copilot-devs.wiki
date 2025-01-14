@@ -15,7 +15,7 @@ Developers can interact with GitHub Copilot Chat using natural language, asking 
 **Context-Aware Suggestions**
 Copilot Chat is deeply integrated into the code editor, which means it has context about the open files, current project, and even recent changes. When developers ask questions, Copilot Chat can reference the code they're working on, making its suggestions highly relevant and accurate.
 
-### GitHub Copilot Extensions
+### Extensions
 GitHub Copilot Chat extensions like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "chat participants" or "copilots" help ensure the GitHub Copilot Chat operates within the intended context.
 
 - `@github` relates to interactions with GitHub repositories, pull requests, or workflows
@@ -67,11 +67,6 @@ GitHub Copilot slash commands are specialized commands that you can type directl
 - **`/translate`** - Converts code from one programming language to another
 
 ---
-
-Slash commands are context-sensitive and depend on the editor or environment you're using. They typically work in editors like Visual Studio Code when GitHub Copilot is enabled. If you want to know which commands are available in your specific setup, you can refer to GitHub Copilot's documentation or experiment within your editor.
-
-### Learning and Documentation  
-Beyond code generation and debugging, GitHub Copilot Chat serves as an educational resource. Developers can ask about best practices, clarify programming concepts, or request examples of specific implementations. It can also summarize documentation or explain code snippets, making it useful for both beginners and seasoned developers.
 
 ## Benefits of GitHub Copilot Chat  
 - Increased Productivity: Automates repetitive coding tasks and accelerates problem-solving.  
