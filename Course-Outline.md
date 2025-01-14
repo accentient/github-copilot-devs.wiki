@@ -23,17 +23,8 @@
   - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
   - [Pull Requests (Github.com)](Activity-‐-Pull-Requests)
-- Other
-  - Configure GitHub Copilot in the IDE
-  - GitHub Copilot and context
-  - GitHub Copilot suggestions
-  - Human language to programming language and back
-  - Programming language to programming language
-  - Generate unit tests
-  - Document code
-- [Safety and security](Safety and security)
-- Questions and answers
-- Conclusion
+- [Privacy and Safety](Privacy-and-Safety)
+- [Conclusion](Conclusion)
 
 ### Not covered
 
