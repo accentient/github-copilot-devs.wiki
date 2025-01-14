@@ -15,6 +15,29 @@ Developers can interact with GitHub Copilot Chat using natural language, asking 
 **Context-Aware Suggestions**
 Copilot Chat is deeply integrated into the code editor, which means it has context about the open files, current project, and even recent changes. When developers ask questions, Copilot Chat can reference the code they're working on, making its suggestions highly relevant and accurate.
 
+### GitHub Copilot Extensions
+GitHub Copilot Chat extensions like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "chat participants" or "copilots" help ensure the GitHub Copilot Chat operates within the intended context.
+
+- `@github` relates to interactions with GitHub repositories, pull requests, or workflows
+- `@terminal` focuses on executing commands or debugging within the integrated terminal
+- `@vscode` targets the Visual Studio Code environment, enabling tasks such as managing settings, interacting with extensions, or handling editor-specific features
+- `@workspace` refers to the project folder or workspace currently open, allowing Copilot to access files, analyze folder structures, or suggest improvements at the project level.
+
+Extensions provide **Clarity**
+   - `@terminal Run the build command for this project.`  
+   - `@workspace Show me all Python files in the current folder.`  
+   - `@github Display the latest commit on the main branch.`
+
+Extensions provide **Precision** 
+   - `@github Create a new issue titled "Bug in login flow".`  
+   - `@vscode Format the currently open file.`  
+   - `@terminal Show the contents of the .env file.`
+
+Extensions provide **Efficiency**
+   - `@workspace List all TODO comments in the codebase.`  
+   - `@terminal Run the database migration script.`  
+   - `@vscode Open the settings.json file.`  
+
 ### Slash Commands
 GitHub Copilot slash commands are specialized commands that you can type directly into your editor, usually prefixed by a `/`, to interact with GitHub Copilot or guide its behavior while generating code. These commands are typically used to improve productivity, direct Copilot's responses, or customize the output it generates.
 
@@ -45,32 +68,7 @@ GitHub Copilot slash commands are specialized commands that you can type directl
 
 ---
 
-Thanks for ensuring the list is thorough! 😊 Let me know if there are any more commands to include.
-
 Slash commands are context-sensitive and depend on the editor or environment you're using. They typically work in editors like Visual Studio Code when GitHub Copilot is enabled. If you want to know which commands are available in your specific setup, you can refer to GitHub Copilot's documentation or experiment within your editor.
-
-### GitHub Copilot Extensions
-GitHub Copilot Chat extensions like `@github`, `@terminal`, `@vscode`, and `@workspace` act as directives to guide the assistant on where to focus its context or actions. These directives, sometimes referred to as "chat participants" or "copilots" help ensure the GitHub Copilot Chat operates within the intended context.
-
-- `@github` relates to interactions with GitHub repositories, pull requests, or workflows
-- `@terminal` focuses on executing commands or debugging within the integrated terminal
-- `@vscode` targets the Visual Studio Code environment, enabling tasks such as managing settings, interacting with extensions, or handling editor-specific features
-- `@workspace` refers to the project folder or workspace currently open, allowing Copilot to access files, analyze folder structures, or suggest improvements at the project level.
-
-Extensions provide **Clarity**
-   - `@terminal Run the build command for this project.`  
-   - `@workspace Show me all Python files in the current folder.`  
-   - `@github Display the latest commit on the main branch.`
-
-Extensions provide **Precision** 
-   - `@github Create a new issue titled "Bug in login flow".`  
-   - `@vscode Format the currently open file.`  
-   - `@terminal Show the contents of the .env file.`
-
-Extensions provide **Efficiency**
-   - `@workspace List all TODO comments in the codebase.`  
-   - `@terminal Run the database migration script.`  
-   - `@vscode Open the settings.json file.`  
 
 ### Learning and Documentation  
 Beyond code generation and debugging, GitHub Copilot Chat serves as an educational resource. Developers can ask about best practices, clarify programming concepts, or request examples of specific implementations. It can also summarize documentation or explain code snippets, making it useful for both beginners and seasoned developers.
