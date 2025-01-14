@@ -22,7 +22,7 @@
   - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
   - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
-  - [Pull Request Descriptions](Activity-‐-Pull-Requests)
+  - [Pull Requests (Github.com)](Activity-‐-Pull-Requests)
 - Other
   - Configure GitHub Copilot in the IDE
   - GitHub Copilot and context
