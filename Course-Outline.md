@@ -23,6 +23,7 @@
   - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
   - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
   - [Pull Requests (Github.com)](Activity-‐-Pull-Requests)
+- [Troubleshooting](Troubleshooting)
 - [Privacy and Safety](Privacy-and-Safety)
 - [Conclusion](Conclusion)
 
