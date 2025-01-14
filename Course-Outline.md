@@ -2,8 +2,7 @@
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [How GitHub Copilot Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
   - [Subscriptions](Subscriptions)
-  - [Setup and Integration](Setup-and-Integration)
-- IDEs and Clients
+[IDE Integration](IDE-Integration)
   - [Visual Studio Code](Visual-Studio-Code)
   - [Visual Studio](Visual-Studio)
   - [JetBrains IDEs](JetBrains-IDEs)
