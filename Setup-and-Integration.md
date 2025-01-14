@@ -8,11 +8,12 @@ Not all editors support both services.
 ## Supported Code Editors
 GitHub Copilot integrates seamlessly with the following editors:
 
-- Visual Studio Code
-- Visual Studio
-- JetBrains IDEs
-- VIM/NeoVIM 
-- Azure Data Studio
+- [Visual Studio Code](Visual-Studio-Code)
+- [Visual Studio](Visual-Studio)
+- [JetBrains IDEs](JetBrains-IDEs)
+- [Vim/NeoVim](Vim-and-NeoVim)
+- [Azure Data Studio](Azure-Data-Studio)
+- [Xcode](Xcode)
 
 ## Third-Party Extensions and Community Support
 Beyond the officially supported IDEs, GitHub Copilot's capabilities can be extended to other editors and IDEs through third-party extensions and community-driven projects, such as these examples:
