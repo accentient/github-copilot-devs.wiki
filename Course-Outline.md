@@ -1,4 +1,5 @@
-- Welcome
+- [GitHub Copilot for Developers](Home)
+- [Course Outline](Course-Outline)
 - [GitHub Copilot Overview](GitHub-Copilot-Overview)
   - [How GitHub Copilot Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
   - [Subscriptions](Subscriptions)
