@@ -132,6 +132,5 @@ Understanding the relationship between prompts and completions is fundamental to
 Effective prompt construction is an iterative process that involves testing, refining, and adapting based on the responses received. By applying these techniques, you can create prompts that guide GitHub Copilot to produce accurate, relevant, and high-quality responses. Experiment with different strategies and continue refining your approach to master the art of prompt engineering.
 
 ## Resources
-Check out these free courses ...
 * [Prompt Engineering with GitHub Copilot](https://www.youtube.com/watch?v=yduxrQkqlxg#msdynttrid=T11ED4Uqm_S_O0dsdmlOeLJ9z0AT5UVH5VqEWWjCLwA)
 * [Prompt Engineering for Developers (ChatGPT)](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
