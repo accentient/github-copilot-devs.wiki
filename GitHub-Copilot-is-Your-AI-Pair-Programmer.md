@@ -32,4 +32,7 @@ To control context effectively, users should:
 
 When interacting with Copilot, it’s important to focus on clearly defining the problem rather than prescribing a specific solution. Copilot excels at generating code to address problems but may struggle or produce errors when tasked with rigid or overly prescriptive instructions.  
 
-By articulating the problem well, you allow Copilot to generate solutions that align with your goals. Providing overly specific instructions can lead to errors, misinterpretations, or hallucinated outputs.  
+By articulating the problem well, you allow Copilot to generate solutions that align with your goals. Providing overly specific instructions can lead to errors, misinterpretations, or hallucinated outputs.
+
+## Resources
+[Collaboration and Deploy with GitHub Copilot](https://developer.microsoft.com/en-us/reactor/events/24502)
