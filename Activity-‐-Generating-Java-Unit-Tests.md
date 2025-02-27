@@ -128,3 +128,6 @@ Why did this unit test fail?
 
 ## Summary
 In this hands-on activity, you developed a Unit Converter application in Java with the help of GitHub Copilot as an AI coding assistant. The activity focused on testing and debugging, where you created and implemented methods for length and temperature conversions, wrote comprehensive unit tests for different scenarios, and used AI-generated suggestions to refine and debug the application. This approach highlighted the importance of testing in improving software quality and showcased how AI tools can enhance the efficiency of software development.
+
+## Resources
+* [Productivity with GitHub Copilot: Docs and Unit Tests (C#)](https://developer.microsoft.com/en-us/reactor/events/24501)
