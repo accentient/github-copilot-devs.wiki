@@ -97,3 +97,6 @@ Add error handling
 
 ## Summary
 In this hands-on activity, you built a Unit Converter application in Python using GitHub Copilot as an AI coding assistant. Through guided prompts, you integrated Copilot into your development workflow, generated code for length, temperature, and weight conversions, implemented error handling, and refined AI-generated suggestions. This experience provided you with practical insights into accelerating software development with AI tools.
+
+## Resources
+* [Building an AI Web Application with Python and Flask](https://developer.microsoft.com/en-us/reactor/events/24500)
